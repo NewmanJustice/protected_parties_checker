@@ -1,0 +1,2239 @@
+[
+  {
+    "id": "protected-001",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "10 Downing Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2AA",
+    "rawText": "10 Downing Street, Westminster, London SW1A 2AA, UK",
+    "canonical": {
+      "tokens": [
+        "10",
+        "downing",
+        "street",
+        "westminster",
+        "london",
+        "sw1a",
+        "2aa"
+      ],
+      "bigrams": [
+        "10 downing",
+        "downing street",
+        "street westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2aa"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "10"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-002",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "70 Whitehall",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2AS",
+    "rawText": "70 Whitehall, Westminster, London SW1A 2AS, UK",
+    "canonical": {
+      "tokens": [
+        "70",
+        "whitehall",
+        "westminster",
+        "london",
+        "sw1a",
+        "2as"
+      ],
+      "bigrams": [
+        "70 whitehall",
+        "whitehall westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2as"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "70"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-003",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Horse Guards Road",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2HQ",
+    "rawText": "1 Horse Guards Road, Westminster, London SW1A 2HQ, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "horse",
+        "guards",
+        "road",
+        "westminster",
+        "london",
+        "sw1a",
+        "2hq"
+      ],
+      "bigrams": [
+        "1 horse",
+        "horse guards",
+        "guards road",
+        "road westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2hq"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-004",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Whitehall",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2HB",
+    "rawText": "Whitehall, Westminster, London SW1A 2HB, UK",
+    "canonical": {
+      "tokens": [
+        "whitehall",
+        "westminster",
+        "london",
+        "sw1a",
+        "2hb"
+      ],
+      "bigrams": [
+        "whitehall westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2hb"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-005",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "2 Marsham Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 4DF",
+    "rawText": "2 Marsham Street, Westminster, London SW1P 4DF, UK",
+    "canonical": {
+      "tokens": [
+        "2",
+        "marsham",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "4df"
+      ],
+      "bigrams": [
+        "2 marsham",
+        "marsham street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 4df"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-006",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Sanctuary Buildings",
+      "20 Great Smith Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 3BT",
+    "rawText": "Sanctuary Buildings, 20 Great Smith Street, Westminster, London SW1P 3BT, UK",
+    "canonical": {
+      "tokens": [
+        "sanctuary",
+        "buildings",
+        "20",
+        "great",
+        "smith",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "3bt"
+      ],
+      "bigrams": [
+        "sanctuary buildings",
+        "buildings 20",
+        "20 great",
+        "great smith",
+        "smith street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 3bt"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "20"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-007",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "39 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0EU",
+    "rawText": "39 Victoria Street, Westminster, London SW1H 0EU, UK",
+    "canonical": {
+      "tokens": [
+        "39",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0eu"
+      ],
+      "bigrams": [
+        "39 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0eu"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "39"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-008",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Great Minster House",
+      "33 Horseferry Road",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 4DR",
+    "rawText": "Great Minster House, 33 Horseferry Road, Westminster, London SW1P 4DR, UK",
+    "canonical": {
+      "tokens": [
+        "great",
+        "minster",
+        "house",
+        "33",
+        "horseferry",
+        "road",
+        "westminster",
+        "london",
+        "sw1p",
+        "4dr"
+      ],
+      "bigrams": [
+        "great minster",
+        "minster house",
+        "house 33",
+        "33 horseferry",
+        "horseferry road",
+        "road westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 4dr"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "33"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-009",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Old Admiralty Building",
+      "Admiralty Place",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2DY",
+    "rawText": "Old Admiralty Building, Admiralty Place, Westminster, London SW1A 2DY, UK",
+    "canonical": {
+      "tokens": [
+        "old",
+        "admiralty",
+        "building",
+        "admiralty",
+        "place",
+        "westminster",
+        "london",
+        "sw1a",
+        "2dy"
+      ],
+      "bigrams": [
+        "old admiralty",
+        "admiralty building",
+        "building admiralty",
+        "admiralty place",
+        "place westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2dy"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-010",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "King Charles Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2AH",
+    "rawText": "King Charles Street, Westminster, London SW1A 2AH, UK",
+    "canonical": {
+      "tokens": [
+        "king",
+        "charles",
+        "street",
+        "westminster",
+        "london",
+        "sw1a",
+        "2ah"
+      ],
+      "bigrams": [
+        "king charles",
+        "charles street",
+        "street westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2ah"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-011",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Caxton House",
+      "Tothill Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 9NA",
+    "rawText": "Caxton House, Tothill Street, Westminster, London SW1H 9NA, UK",
+    "canonical": {
+      "tokens": [
+        "caxton",
+        "house",
+        "tothill",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "9na"
+      ],
+      "bigrams": [
+        "caxton house",
+        "house tothill",
+        "tothill street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 9na"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-012",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Seacole Building",
+      "2 Marsham Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 4DF",
+    "rawText": "Seacole Building, 2 Marsham Street, Westminster, London SW1P 4DF, UK",
+    "canonical": {
+      "tokens": [
+        "seacole",
+        "building",
+        "2",
+        "marsham",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "4df"
+      ],
+      "bigrams": [
+        "seacole building",
+        "building 2",
+        "2 marsham",
+        "marsham street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 4df"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-013",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "2 Marsham Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 4DF",
+    "rawText": "2 Marsham Street, Westminster, London SW1P 4DF, UK",
+    "canonical": {
+      "tokens": [
+        "2",
+        "marsham",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "4df"
+      ],
+      "bigrams": [
+        "2 marsham",
+        "marsham street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 4df"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-014",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "100 Parliament Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2BQ",
+    "rawText": "100 Parliament Street, Westminster, London SW1A 2BQ, UK",
+    "canonical": {
+      "tokens": [
+        "100",
+        "parliament",
+        "street",
+        "westminster",
+        "london",
+        "sw1a",
+        "2bq"
+      ],
+      "bigrams": [
+        "100 parliament",
+        "parliament street",
+        "street westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2bq"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "100"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-015",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-016",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "100 Parliament Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2BQ",
+    "rawText": "100 Parliament Street, Westminster, London SW1A 2BQ, UK",
+    "canonical": {
+      "tokens": [
+        "100",
+        "parliament",
+        "street",
+        "westminster",
+        "london",
+        "sw1a",
+        "2bq"
+      ],
+      "bigrams": [
+        "100 parliament",
+        "parliament street",
+        "street westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2bq"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "100"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-017",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "102 Petty France",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 9AJ",
+    "rawText": "102 Petty France, Westminster, London SW1H 9AJ, UK",
+    "canonical": {
+      "tokens": [
+        "102",
+        "petty",
+        "france",
+        "westminster",
+        "london",
+        "sw1h",
+        "9aj"
+      ],
+      "bigrams": [
+        "102 petty",
+        "petty france",
+        "france westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 9aj"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "102"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-018",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "2 Marsham Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 4DF",
+    "rawText": "2 Marsham Street, Westminster, London SW1P 4DF, UK",
+    "canonical": {
+      "tokens": [
+        "2",
+        "marsham",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "4df"
+      ],
+      "bigrams": [
+        "2 marsham",
+        "marsham street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 4df"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-019",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Old Admiralty Building",
+      "Admiralty Place",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2DY",
+    "rawText": "Old Admiralty Building, Admiralty Place, Westminster, London SW1A 2DY, UK",
+    "canonical": {
+      "tokens": [
+        "old",
+        "admiralty",
+        "building",
+        "admiralty",
+        "place",
+        "westminster",
+        "london",
+        "sw1a",
+        "2dy"
+      ],
+      "bigrams": [
+        "old admiralty",
+        "admiralty building",
+        "building admiralty",
+        "admiralty place",
+        "place westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2dy"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-020",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "22 Whitehall",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2EG",
+    "rawText": "22 Whitehall, Westminster, London SW1A 2EG, UK",
+    "canonical": {
+      "tokens": [
+        "22",
+        "whitehall",
+        "westminster",
+        "london",
+        "sw1a",
+        "2eg"
+      ],
+      "bigrams": [
+        "22 whitehall",
+        "whitehall westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2eg"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "22"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-021",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "9 Downing Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2AG",
+    "rawText": "9 Downing Street, Westminster, London SW1A 2AG, UK",
+    "canonical": {
+      "tokens": [
+        "9",
+        "downing",
+        "street",
+        "westminster",
+        "london",
+        "sw1a",
+        "2ag"
+      ],
+      "bigrams": [
+        "9 downing",
+        "downing street",
+        "street westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2ag"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "9"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-022",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "100 Parliament Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1A 2BQ",
+    "rawText": "100 Parliament Street, Westminster, London SW1A 2BQ, UK",
+    "canonical": {
+      "tokens": [
+        "100",
+        "parliament",
+        "street",
+        "westminster",
+        "london",
+        "sw1a",
+        "2bq"
+      ],
+      "bigrams": [
+        "100 parliament",
+        "parliament street",
+        "street westminster",
+        "westminster london",
+        "london sw1a",
+        "sw1a 2bq"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1A",
+      "numbers": [
+        "100"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-023",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-024",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "2 Marsham Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 4DF",
+    "rawText": "2 Marsham Street, Westminster, London SW1P 4DF, UK",
+    "canonical": {
+      "tokens": [
+        "2",
+        "marsham",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "4df"
+      ],
+      "bigrams": [
+        "2 marsham",
+        "marsham street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 4df"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-025",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Sanctuary Buildings",
+      "20 Great Smith Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 3BT",
+    "rawText": "Sanctuary Buildings, 20 Great Smith Street, Westminster, London SW1P 3BT, UK",
+    "canonical": {
+      "tokens": [
+        "sanctuary",
+        "buildings",
+        "20",
+        "great",
+        "smith",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "3bt"
+      ],
+      "bigrams": [
+        "sanctuary buildings",
+        "buildings 20",
+        "20 great",
+        "great smith",
+        "smith street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 3bt"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "20"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-026",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "102 Petty France",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 9AJ",
+    "rawText": "102 Petty France, Westminster, London SW1H 9AJ, UK",
+    "canonical": {
+      "tokens": [
+        "102",
+        "petty",
+        "france",
+        "westminster",
+        "london",
+        "sw1h",
+        "9aj"
+      ],
+      "bigrams": [
+        "102 petty",
+        "petty france",
+        "france westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 9aj"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "102"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-027",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "102 Petty France",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 9AJ",
+    "rawText": "102 Petty France, Westminster, London SW1H 9AJ, UK",
+    "canonical": {
+      "tokens": [
+        "102",
+        "petty",
+        "france",
+        "westminster",
+        "london",
+        "sw1h",
+        "9aj"
+      ],
+      "bigrams": [
+        "102 petty",
+        "petty france",
+        "france westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 9aj"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "102"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-028",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Sanctuary Buildings",
+      "20 Great Smith Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 3BT",
+    "rawText": "Sanctuary Buildings, 20 Great Smith Street, Westminster, London SW1P 3BT, UK",
+    "canonical": {
+      "tokens": [
+        "sanctuary",
+        "buildings",
+        "20",
+        "great",
+        "smith",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "3bt"
+      ],
+      "bigrams": [
+        "sanctuary buildings",
+        "buildings 20",
+        "20 great",
+        "great smith",
+        "smith street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 3bt"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "20"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-029",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Sanctuary Buildings",
+      "20 Great Smith Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1P 3BT",
+    "rawText": "Sanctuary Buildings, 20 Great Smith Street, Westminster, London SW1P 3BT, UK",
+    "canonical": {
+      "tokens": [
+        "sanctuary",
+        "buildings",
+        "20",
+        "great",
+        "smith",
+        "street",
+        "westminster",
+        "london",
+        "sw1p",
+        "3bt"
+      ],
+      "bigrams": [
+        "sanctuary buildings",
+        "buildings 20",
+        "20 great",
+        "great smith",
+        "smith street",
+        "street westminster",
+        "westminster london",
+        "london sw1p",
+        "sw1p 3bt"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1P",
+      "numbers": [
+        "20"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-030",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-031",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-032",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-033",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-034",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-035",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "102 Petty France",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 9AJ",
+    "rawText": "102 Petty France, Westminster, London SW1H 9AJ, UK",
+    "canonical": {
+      "tokens": [
+        "102",
+        "petty",
+        "france",
+        "westminster",
+        "london",
+        "sw1h",
+        "9aj"
+      ],
+      "bigrams": [
+        "102 petty",
+        "petty france",
+        "france westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 9aj"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "102"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-036",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Finlaison House",
+      "15-17 Furnival Street"
+    ],
+    "postcode": "London EC4A 1AB",
+    "rawText": "Finlaison House, 15-17 Furnival Street, London EC4A 1AB, UK",
+    "canonical": {
+      "tokens": [
+        "finlaison",
+        "house",
+        "15",
+        "17",
+        "furnival",
+        "street",
+        "london",
+        "ec4a",
+        "1ab"
+      ],
+      "bigrams": [
+        "finlaison house",
+        "house 15",
+        "15 17",
+        "17 furnival",
+        "furnival street",
+        "street london",
+        "london ec4a",
+        "ec4a 1ab"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "EC4A",
+      "numbers": [
+        "15",
+        "17"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-037",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-038",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-039",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "10 South Colonnade",
+      "Canary Wharf"
+    ],
+    "postcode": "London E14 4PU",
+    "rawText": "10 South Colonnade, Canary Wharf, London E14 4PU, UK",
+    "canonical": {
+      "tokens": [
+        "10",
+        "south",
+        "colonnade",
+        "canary",
+        "wharf",
+        "london",
+        "e14",
+        "4pu"
+      ],
+      "bigrams": [
+        "10 south",
+        "south colonnade",
+        "colonnade canary",
+        "canary wharf",
+        "wharf london",
+        "london e14",
+        "e14 4pu"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "E14",
+      "numbers": [
+        "10"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-040",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Drummond Gate",
+      "Pimlico"
+    ],
+    "postcode": "London SW1V 2QQ",
+    "rawText": "1 Drummond Gate, Pimlico, London SW1V 2QQ, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "drummond",
+        "gate",
+        "pimlico",
+        "london",
+        "sw1v",
+        "2qq"
+      ],
+      "bigrams": [
+        "1 drummond",
+        "drummond gate",
+        "gate pimlico",
+        "pimlico london",
+        "london sw1v",
+        "sw1v 2qq"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1V",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-041",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "The White Chapel Building",
+      "10 Whitechapel High Street"
+    ],
+    "postcode": "London E1 8QS",
+    "rawText": "The White Chapel Building, 10 Whitechapel High Street, London E1 8QS, UK",
+    "canonical": {
+      "tokens": [
+        "the",
+        "white",
+        "chapel",
+        "building",
+        "10",
+        "whitechapel",
+        "high",
+        "street",
+        "london",
+        "e1",
+        "8qs"
+      ],
+      "bigrams": [
+        "the white",
+        "white chapel",
+        "chapel building",
+        "building 10",
+        "10 whitechapel",
+        "whitechapel high",
+        "high street",
+        "street london",
+        "london e1",
+        "e1 8qs"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "E1",
+      "numbers": [
+        "10"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-042",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Hubble Road"
+    ],
+    "postcode": "Cheltenham GL51 0EX",
+    "rawText": "Hubble Road, Cheltenham GL51 0EX, UK",
+    "canonical": {
+      "tokens": [
+        "hubble",
+        "road",
+        "cheltenham",
+        "gl51",
+        "0ex"
+      ],
+      "bigrams": [
+        "hubble road",
+        "road cheltenham",
+        "cheltenham gl51",
+        "gl51 0ex"
+      ],
+      "postcodeOutward": "Cheltenham",
+      "postcodeInward": "GL51",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-043",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Eastbrook",
+      "Shaftesbury Road"
+    ],
+    "postcode": "Cambridge CB2 8DF",
+    "rawText": "Eastbrook, Shaftesbury Road, Cambridge CB2 8DF, UK",
+    "canonical": {
+      "tokens": [
+        "eastbrook",
+        "shaftesbury",
+        "road",
+        "cambridge",
+        "cb2",
+        "8df"
+      ],
+      "bigrams": [
+        "eastbrook shaftesbury",
+        "shaftesbury road",
+        "road cambridge",
+        "cambridge cb2",
+        "cb2 8df"
+      ],
+      "postcodeOutward": "Cambridge",
+      "postcodeInward": "CB2",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-044",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Citygate",
+      "St James' Boulevard"
+    ],
+    "postcode": "Newcastle upon Tyne NE1 4WH",
+    "rawText": "Citygate, St James' Boulevard, Newcastle upon Tyne NE1 4WH, UK",
+    "canonical": {
+      "tokens": [
+        "citygate",
+        "st",
+        "james",
+        "boulevard",
+        "newcastle",
+        "upon",
+        "tyne",
+        "ne1",
+        "4wh"
+      ],
+      "bigrams": [
+        "citygate st",
+        "st james",
+        "james boulevard",
+        "boulevard newcastle",
+        "newcastle upon",
+        "upon tyne",
+        "tyne ne1",
+        "ne1 4wh"
+      ],
+      "postcodeOutward": "Newcastle",
+      "postcodeInward": "upon",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-045",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Piccadilly Gate",
+      "Store Street"
+    ],
+    "postcode": "Manchester M1 2WD",
+    "rawText": "Piccadilly Gate, Store Street, Manchester M1 2WD, UK",
+    "canonical": {
+      "tokens": [
+        "piccadilly",
+        "gate",
+        "store",
+        "street",
+        "manchester",
+        "m1",
+        "2wd"
+      ],
+      "bigrams": [
+        "piccadilly gate",
+        "gate store",
+        "store street",
+        "street manchester",
+        "manchester m1",
+        "m1 2wd"
+      ],
+      "postcodeOutward": "Manchester",
+      "postcodeInward": "M1",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-046",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Bridge House",
+      "1 Walnut Tree Close"
+    ],
+    "postcode": "Guildford GU1 4GA",
+    "rawText": "Bridge House, 1 Walnut Tree Close, Guildford GU1 4GA, UK",
+    "canonical": {
+      "tokens": [
+        "bridge",
+        "house",
+        "1",
+        "walnut",
+        "tree",
+        "close",
+        "guildford",
+        "gu1",
+        "4ga"
+      ],
+      "bigrams": [
+        "bridge house",
+        "house 1",
+        "1 walnut",
+        "walnut tree",
+        "tree close",
+        "close guildford",
+        "guildford gu1",
+        "gu1 4ga"
+      ],
+      "postcodeOutward": "Guildford",
+      "postcodeInward": "GU1",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-047",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "2 Rivergate",
+      "Temple Quay"
+    ],
+    "postcode": "Bristol BS1 6EH",
+    "rawText": "2 Rivergate, Temple Quay, Bristol BS1 6EH, UK",
+    "canonical": {
+      "tokens": [
+        "2",
+        "rivergate",
+        "temple",
+        "quay",
+        "bristol",
+        "bs1",
+        "6eh"
+      ],
+      "bigrams": [
+        "2 rivergate",
+        "rivergate temple",
+        "temple quay",
+        "quay bristol",
+        "bristol bs1",
+        "bs1 6eh"
+      ],
+      "postcodeOutward": "Bristol",
+      "postcodeInward": "BS1",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-048",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "5 St Philip's Place"
+    ],
+    "postcode": "Birmingham B3 2PW",
+    "rawText": "5 St Philip's Place, Birmingham B3 2PW, UK",
+    "canonical": {
+      "tokens": [
+        "5",
+        "st",
+        "philip",
+        "s",
+        "place",
+        "birmingham",
+        "b3",
+        "2pw"
+      ],
+      "bigrams": [
+        "5 st",
+        "st philip",
+        "philip s",
+        "s place",
+        "place birmingham",
+        "birmingham b3",
+        "b3 2pw"
+      ],
+      "postcodeOutward": "Birmingham",
+      "postcodeInward": "B3",
+      "numbers": [
+        "5"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-049",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Lateral",
+      "8 City Walk"
+    ],
+    "postcode": "Leeds LS11 9AT",
+    "rawText": "Lateral, 8 City Walk, Leeds LS11 9AT, UK",
+    "canonical": {
+      "tokens": [
+        "lateral",
+        "8",
+        "city",
+        "walk",
+        "leeds",
+        "ls11",
+        "9at"
+      ],
+      "bigrams": [
+        "lateral 8",
+        "8 city",
+        "city walk",
+        "walk leeds",
+        "leeds ls11",
+        "ls11 9at"
+      ],
+      "postcodeOutward": "Leeds",
+      "postcodeInward": "LS11",
+      "numbers": [
+        "8"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-050",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-051",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Melville Crescent"
+    ],
+    "postcode": "Edinburgh EH3 7HW",
+    "rawText": "1 Melville Crescent, Edinburgh EH3 7HW, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "melville",
+        "crescent",
+        "edinburgh",
+        "eh3",
+        "7hw"
+      ],
+      "bigrams": [
+        "1 melville",
+        "melville crescent",
+        "crescent edinburgh",
+        "edinburgh eh3",
+        "eh3 7hw"
+      ],
+      "postcodeOutward": "Edinburgh",
+      "postcodeInward": "EH3",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-052",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Cathays Park"
+    ],
+    "postcode": "Cardiff CF10 3NQ",
+    "rawText": "Cathays Park, Cardiff CF10 3NQ, UK",
+    "canonical": {
+      "tokens": [
+        "cathays",
+        "park",
+        "cardiff",
+        "cf10",
+        "3nq"
+      ],
+      "bigrams": [
+        "cathays park",
+        "park cardiff",
+        "cardiff cf10",
+        "cf10 3nq"
+      ],
+      "postcodeOutward": "Cardiff",
+      "postcodeInward": "CF10",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-053",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Stormont Estate"
+    ],
+    "postcode": "Belfast BT4 3TT",
+    "rawText": "Stormont Estate, Belfast BT4 3TT, UK",
+    "canonical": {
+      "tokens": [
+        "stormont",
+        "estate",
+        "belfast",
+        "bt4",
+        "3tt"
+      ],
+      "bigrams": [
+        "stormont estate",
+        "estate belfast",
+        "belfast bt4",
+        "bt4 3tt"
+      ],
+      "postcodeOutward": "Belfast",
+      "postcodeInward": "BT4",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-054",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "1 Victoria Street",
+      "Westminster"
+    ],
+    "postcode": "London SW1H 0ET",
+    "rawText": "1 Victoria Street, Westminster, London SW1H 0ET, UK",
+    "canonical": {
+      "tokens": [
+        "1",
+        "victoria",
+        "street",
+        "westminster",
+        "london",
+        "sw1h",
+        "0et"
+      ],
+      "bigrams": [
+        "1 victoria",
+        "victoria street",
+        "street westminster",
+        "westminster london",
+        "london sw1h",
+        "sw1h 0et"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "SW1H",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-055",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "The Belgrave Centre",
+      "Stanley Place",
+      "Talbot Street"
+    ],
+    "postcode": "Nottingham NG1 5GG",
+    "rawText": "The Belgrave Centre, Stanley Place, Talbot Street, Nottingham NG1 5GG, UK",
+    "canonical": {
+      "tokens": [
+        "the",
+        "belgrave",
+        "centre",
+        "stanley",
+        "place",
+        "talbot",
+        "street",
+        "nottingham",
+        "ng1",
+        "5gg"
+      ],
+      "bigrams": [
+        "the belgrave",
+        "belgrave centre",
+        "centre stanley",
+        "stanley place",
+        "place talbot",
+        "talbot street",
+        "street nottingham",
+        "nottingham ng1",
+        "ng1 5gg"
+      ],
+      "postcodeOutward": "Nottingham",
+      "postcodeInward": "NG1",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-056",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "5 St Philip's Place"
+    ],
+    "postcode": "Birmingham B3 2PW",
+    "rawText": "5 St Philip's Place, Birmingham B3 2PW, UK",
+    "canonical": {
+      "tokens": [
+        "5",
+        "st",
+        "philip",
+        "s",
+        "place",
+        "birmingham",
+        "b3",
+        "2pw"
+      ],
+      "bigrams": [
+        "5 st",
+        "st philip",
+        "philip s",
+        "s place",
+        "place birmingham",
+        "birmingham b3",
+        "b3 2pw"
+      ],
+      "postcodeOutward": "Birmingham",
+      "postcodeInward": "B3",
+      "numbers": [
+        "5"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-057",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "2 Rivergate",
+      "Temple Quay"
+    ],
+    "postcode": "Bristol BS1 6EH",
+    "rawText": "2 Rivergate, Temple Quay, Bristol BS1 6EH, UK",
+    "canonical": {
+      "tokens": [
+        "2",
+        "rivergate",
+        "temple",
+        "quay",
+        "bristol",
+        "bs1",
+        "6eh"
+      ],
+      "bigrams": [
+        "2 rivergate",
+        "rivergate temple",
+        "temple quay",
+        "quay bristol",
+        "bristol bs1",
+        "bs1 6eh"
+      ],
+      "postcodeOutward": "Bristol",
+      "postcodeInward": "BS1",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  },
+  {
+    "id": "protected-058",
+    "type": "GOV_BUILDING",
+    "addressLines": [
+      "Piccadilly Gate",
+      "Store Street"
+    ],
+    "postcode": "Manchester M1 2WD",
+    "rawText": "Piccadilly Gate, Store Street, Manchester M1 2WD, UK",
+    "canonical": {
+      "tokens": [
+        "piccadilly",
+        "gate",
+        "store",
+        "street",
+        "manchester",
+        "m1",
+        "2wd"
+      ],
+      "bigrams": [
+        "piccadilly gate",
+        "gate store",
+        "store street",
+        "street manchester",
+        "manchester m1",
+        "m1 2wd"
+      ],
+      "postcodeOutward": "Manchester",
+      "postcodeInward": "M1",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "government",
+        "building"
+      ]
+    }
+  }
+]

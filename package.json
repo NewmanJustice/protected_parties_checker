@@ -1,0 +1,8 @@
+{
+  "name": "protected_parties_checker",
+  "version": "1.0.0",
+  "description": "Protected Parties Checker - Java API with agent workflow support",
+  "dependencies": {
+    "orchestr8": "^2.5.0"
+  }
+}

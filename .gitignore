@@ -1,0 +1,29 @@
+# Build outputs
+build/
+.gradle/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Gradle
+gradle-8.7-bin.zip
+
+# Node
+node_modules/
+
+# Logs
+*.log
+auditLog.json
+
+# Agent workflow
+.claude/implement-queue.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dev container (contains local credentials)
+.devcontainer/

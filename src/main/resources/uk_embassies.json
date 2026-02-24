@@ -1,0 +1,4796 @@
+[
+  {
+    "id": "protected-embassy-001",
+    "type": "EMBASSY",
+    "addressLines": [
+      "33 St George\u2019s Drive",
+      "Pimlico"
+    ],
+    "postcode": "SW1V 4DG",
+    "rawText": "33 St George\u2019s Drive, Pimlico, London SW1V 4DG, UK",
+    "canonical": {
+      "tokens": [
+        "st",
+        "george",
+        "drive",
+        "pimlico",
+        "london"
+      ],
+      "bigrams": [
+        "st george",
+        "george drive",
+        "drive pimlico",
+        "pimlico london"
+      ],
+      "postcodeOutward": "SW1V",
+      "postcodeInward": "4DG",
+      "numbers": [
+        "33"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-002",
+    "type": "EMBASSY",
+    "addressLines": [
+      "1\u20133 Riding House Street",
+      "Westminster"
+    ],
+    "postcode": "W1W 7DR",
+    "rawText": "1\u20133 Riding House Street, Westminster, London W1W 7DR, UK",
+    "canonical": {
+      "tokens": [
+        "riding",
+        "house",
+        "street",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "riding house",
+        "house street",
+        "street westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "W1W",
+      "postcodeInward": "7DR",
+      "numbers": [
+        "1",
+        "3"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-003",
+    "type": "EMBASSY",
+    "addressLines": [
+      "22 Dorset Street",
+      "Marylebone"
+    ],
+    "postcode": "W1U 6QY",
+    "rawText": "22 Dorset Street, Marylebone, London W1U 6QY, UK",
+    "canonical": {
+      "tokens": [
+        "dorset",
+        "street",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "dorset street",
+        "street marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1U",
+      "postcodeInward": "6QY",
+      "numbers": [
+        "22"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-004",
+    "type": "EMBASSY",
+    "addressLines": [
+      "45 Crawford Place",
+      "Marylebone"
+    ],
+    "postcode": "W1H 4LP",
+    "rawText": "45 Crawford Place, Marylebone, London W1H 4LP, UK",
+    "canonical": {
+      "tokens": [
+        "crawford",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "crawford place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1H",
+      "postcodeInward": "4LP",
+      "numbers": [
+        "45"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-005",
+    "type": "EMBASSY",
+    "addressLines": [
+      "65 Brook Street",
+      "Mayfair"
+    ],
+    "postcode": "W1K 4AH",
+    "rawText": "65 Brook Street, Mayfair, London W1K 4AH, UK",
+    "canonical": {
+      "tokens": [
+        "brook",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "brook street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1K",
+      "postcodeInward": "4AH",
+      "numbers": [
+        "65"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-006",
+    "type": "EMBASSY",
+    "addressLines": [
+      "25A Cheniston Gardens",
+      "South Kensington"
+    ],
+    "postcode": "W8 6TG",
+    "rawText": "25A Cheniston Gardens, South Kensington, London W8 6TG, UK",
+    "canonical": {
+      "tokens": [
+        "25a",
+        "cheniston",
+        "gardens",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "25a cheniston",
+        "cheniston gardens",
+        "gardens south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "6TG",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-007",
+    "type": "EMBASSY",
+    "addressLines": [
+      "Australia House",
+      "Strand",
+      "Aldwych"
+    ],
+    "postcode": "WC2B 4LA",
+    "rawText": "Australia House, Strand, Aldwych, London WC2B 4LA, UK",
+    "canonical": {
+      "tokens": [
+        "australia",
+        "house",
+        "strand",
+        "aldwych",
+        "london"
+      ],
+      "bigrams": [
+        "australia house",
+        "house strand",
+        "strand aldwych",
+        "aldwych london"
+      ],
+      "postcodeOutward": "WC2B",
+      "postcodeInward": "4LA",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-008",
+    "type": "EMBASSY",
+    "addressLines": [
+      "18 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8PX",
+    "rawText": "18 Belgrave Square, Belgravia, London SW1X 8PX, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8PX",
+      "numbers": [
+        "18"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-009",
+    "type": "EMBASSY",
+    "addressLines": [
+      "66 Holland Park"
+    ],
+    "postcode": "W11 3SJ",
+    "rawText": "66 Holland Park, London W11 3SJ, UK",
+    "canonical": {
+      "tokens": [
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "3SJ",
+      "numbers": [
+        "66"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-010",
+    "type": "EMBASSY",
+    "addressLines": [
+      "10 Chesterfield Street",
+      "Mayfair"
+    ],
+    "postcode": "W1J 5JL",
+    "rawText": "10 Chesterfield Street, Mayfair, London W1J 5JL, UK",
+    "canonical": {
+      "tokens": [
+        "chesterfield",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "chesterfield street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1J",
+      "postcodeInward": "5JL",
+      "numbers": [
+        "10"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-011",
+    "type": "EMBASSY",
+    "addressLines": [
+      "30 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8QB",
+    "rawText": "30 Belgrave Square, Belgravia, London SW1X 8QB, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8QB",
+      "numbers": [
+        "30"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-012",
+    "type": "EMBASSY",
+    "addressLines": [
+      "28 Queen's Gate",
+      "Kensington"
+    ],
+    "postcode": "SW7 5JA",
+    "rawText": "28 Queen's Gate, Kensington, London SW7 5JA, UK",
+    "canonical": {
+      "tokens": [
+        "queen",
+        "gate",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "queen gate",
+        "gate kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5JA",
+      "numbers": [
+        "28"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-013",
+    "type": "EMBASSY",
+    "addressLines": [
+      "1 Great Russell Street",
+      "Bloomsbury"
+    ],
+    "postcode": "WC1B 3ND",
+    "rawText": "1 Great Russell Street, Bloomsbury, London WC1B 3ND, UK",
+    "canonical": {
+      "tokens": [
+        "great",
+        "russell",
+        "street",
+        "bloomsbury",
+        "london"
+      ],
+      "bigrams": [
+        "great russell",
+        "russell street",
+        "street bloomsbury",
+        "bloomsbury london"
+      ],
+      "postcodeOutward": "WC1B",
+      "postcodeInward": "3ND",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-014",
+    "type": "EMBASSY",
+    "addressLines": [
+      "6 Kensington Court",
+      "South Kensington"
+    ],
+    "postcode": "W8 5DL",
+    "rawText": "6 Kensington Court, South Kensington, London W8 5DL, UK",
+    "canonical": {
+      "tokens": [
+        "kensington",
+        "court",
+        "south",
+        "london"
+      ],
+      "bigrams": [
+        "kensington court",
+        "court south",
+        "south london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "5DL",
+      "numbers": [
+        "6"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-015",
+    "type": "EMBASSY",
+    "addressLines": [
+      "45 Crawford Place",
+      "Marylebone"
+    ],
+    "postcode": "W1H 4LP",
+    "rawText": "45 Crawford Place, Marylebone, London W1H 4LP, UK",
+    "canonical": {
+      "tokens": [
+        "crawford",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "crawford place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1H",
+      "postcodeInward": "4LP",
+      "numbers": [
+        "45"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-016",
+    "type": "EMBASSY",
+    "addressLines": [
+      "17 Grosvenor Crescent",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 7EE",
+    "rawText": "17 Grosvenor Crescent, Belgravia, London SW1X 7EE, UK",
+    "canonical": {
+      "tokens": [
+        "grosvenor",
+        "crescent",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "grosvenor crescent",
+        "crescent belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "7EE",
+      "numbers": [
+        "17"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-017",
+    "type": "EMBASSY",
+    "addressLines": [
+      "106 Eaton Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1W 9AD",
+    "rawText": "106 Eaton Square, Belgravia, London SW1W 9AD, UK",
+    "canonical": {
+      "tokens": [
+        "eaton",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "eaton square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1W",
+      "postcodeInward": "9AD",
+      "numbers": [
+        "106"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-018",
+    "type": "EMBASSY",
+    "addressLines": [
+      "5-7 Lexham Gardens",
+      "South Kensington"
+    ],
+    "postcode": "W8 5JJ",
+    "rawText": "5-7 Lexham Gardens, South Kensington, London W8 5JJ, UK",
+    "canonical": {
+      "tokens": [
+        "lexham",
+        "gardens",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "lexham gardens",
+        "gardens south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "5JJ",
+      "numbers": [
+        "5",
+        "7"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-019",
+    "type": "EMBASSY",
+    "addressLines": [
+      "6 Stratford Place",
+      "Marylebone"
+    ],
+    "postcode": "W1C 1AY",
+    "rawText": "6 Stratford Place, Marylebone, London W1C 1AY, UK",
+    "canonical": {
+      "tokens": [
+        "stratford",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "stratford place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1C",
+      "postcodeInward": "1AY",
+      "numbers": [
+        "6"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-020",
+    "type": "EMBASSY",
+    "addressLines": [
+      "14/16 Cockspur Street",
+      "Westminster"
+    ],
+    "postcode": "SW1Y 5BL",
+    "rawText": "14/16 Cockspur Street, Westminster, London SW1Y 5BL, UK",
+    "canonical": {
+      "tokens": [
+        "cockspur",
+        "street",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "cockspur street",
+        "street westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1Y",
+      "postcodeInward": "5BL",
+      "numbers": [
+        "14",
+        "16"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-021",
+    "type": "EMBASSY",
+    "addressLines": [
+      "19-20 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8PG",
+    "rawText": "19-20 Belgrave Square, Belgravia, London SW1X 8PG, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8PG",
+      "numbers": [
+        "19",
+        "20"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-022",
+    "type": "EMBASSY",
+    "addressLines": [
+      "186\u2013188 Queen's Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5HL",
+    "rawText": "186\u2013188 Queen's Gate, South Kensington, London SW7 5HL, UK",
+    "canonical": {
+      "tokens": [
+        "queen",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "queen gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5HL",
+      "numbers": [
+        "186",
+        "188"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-023",
+    "type": "EMBASSY",
+    "addressLines": [
+      "58\u201359 Trafalgar Square"
+    ],
+    "postcode": "WC2N 5DX",
+    "rawText": "58\u201359 Trafalgar Square, London WC2N 5DX, UK",
+    "canonical": {
+      "tokens": [
+        "trafalgar",
+        "square",
+        "london"
+      ],
+      "bigrams": [
+        "trafalgar square",
+        "square london"
+      ],
+      "postcodeOutward": "WC2N",
+      "postcodeInward": "5DX",
+      "numbers": [
+        "58",
+        "59"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-024",
+    "type": "EMBASSY",
+    "addressLines": [
+      "64 Brondesbury Park",
+      "Willesden"
+    ],
+    "postcode": "NW6 7AT",
+    "rawText": "64 Brondesbury Park, Willesden, London NW6 7AT, UK",
+    "canonical": {
+      "tokens": [
+        "brondesbury",
+        "park",
+        "willesden",
+        "london"
+      ],
+      "bigrams": [
+        "brondesbury park",
+        "park willesden",
+        "willesden london"
+      ],
+      "postcodeOutward": "NW6",
+      "postcodeInward": "7AT",
+      "numbers": [
+        "64"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-025",
+    "type": "EMBASSY",
+    "addressLines": [
+      "84 Holland Park"
+    ],
+    "postcode": "W11 3SB",
+    "rawText": "84 Holland Park, London W11 3SB, UK",
+    "canonical": {
+      "tokens": [
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "3SB",
+      "numbers": [
+        "84"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-026",
+    "type": "EMBASSY",
+    "addressLines": [
+      "Canada House",
+      "Trafalgar Square"
+    ],
+    "postcode": "SW1Y 5BJ",
+    "rawText": "Canada House, Trafalgar Square, London SW1Y 5BJ, UK",
+    "canonical": {
+      "tokens": [
+        "canada",
+        "house",
+        "trafalgar",
+        "square",
+        "london"
+      ],
+      "bigrams": [
+        "canada house",
+        "house trafalgar",
+        "trafalgar square",
+        "square london"
+      ],
+      "postcodeOutward": "SW1Y",
+      "postcodeInward": "5BJ",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-027",
+    "type": "EMBASSY",
+    "addressLines": [
+      "37-41 Old Queen Street",
+      "Westminster"
+    ],
+    "postcode": "SW1H 9JA",
+    "rawText": "37-41 Old Queen Street, Westminster, London SW1H 9JA, UK",
+    "canonical": {
+      "tokens": [
+        "old",
+        "queen",
+        "street",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "old queen",
+        "queen street",
+        "street westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1H",
+      "postcodeInward": "9JA",
+      "numbers": [
+        "37",
+        "41"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-028",
+    "type": "EMBASSY",
+    "addressLines": [
+      "49\u201351 Portland Place",
+      "Marylebone"
+    ],
+    "postcode": "W1B 1JL",
+    "rawText": "49\u201351 Portland Place, Marylebone, London W1B 1JL, UK",
+    "canonical": {
+      "tokens": [
+        "portland",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "portland place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1B",
+      "postcodeInward": "1JL",
+      "numbers": [
+        "49",
+        "51"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-029",
+    "type": "EMBASSY",
+    "addressLines": [
+      "3 Hans Crescent",
+      "Knightsbridge"
+    ],
+    "postcode": "SW1X 0LN",
+    "rawText": "3 Hans Crescent, Knightsbridge, London SW1X 0LN, UK",
+    "canonical": {
+      "tokens": [
+        "hans",
+        "crescent",
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "hans crescent",
+        "crescent knightsbridge",
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "0LN",
+      "numbers": [
+        "3"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-030",
+    "type": "EMBASSY",
+    "addressLines": [
+      "281 Gray's Inn Road",
+      "Fitzrovia"
+    ],
+    "postcode": "WC1X 8QF",
+    "rawText": "281 Gray's Inn Road, Fitzrovia, London WC1X 8QF, UK",
+    "canonical": {
+      "tokens": [
+        "gray",
+        "inn",
+        "road",
+        "fitzrovia",
+        "london"
+      ],
+      "bigrams": [
+        "gray inn",
+        "inn road",
+        "road fitzrovia",
+        "fitzrovia london"
+      ],
+      "postcodeOutward": "WC1X",
+      "postcodeInward": "8QF",
+      "numbers": [
+        "281"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-031",
+    "type": "EMBASSY",
+    "addressLines": [
+      "101 New Street Hill",
+      "Bromley"
+    ],
+    "postcode": "SE1 3AY",
+    "rawText": "101 New Street Hill, Bromley, London SE1 3AY, UK",
+    "canonical": {
+      "tokens": [
+        "new",
+        "street",
+        "hill",
+        "bromley",
+        "london"
+      ],
+      "bigrams": [
+        "new street",
+        "street hill",
+        "hill bromley",
+        "bromley london"
+      ],
+      "postcodeOutward": "SE1",
+      "postcodeInward": "3AY",
+      "numbers": [
+        "101"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-032",
+    "type": "EMBASSY",
+    "addressLines": [
+      "23 Woodstock St",
+      "Mayfair"
+    ],
+    "postcode": "W1C 2AS",
+    "rawText": "23 Woodstock St, Mayfair, London W1C 2AS, UK",
+    "canonical": {
+      "tokens": [
+        "woodstock",
+        "st",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "woodstock st",
+        "st mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1C",
+      "postcodeInward": "2AS",
+      "numbers": [
+        "23"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-033",
+    "type": "EMBASSY",
+    "addressLines": [
+      "21 Conway Street",
+      "Fitzrovia"
+    ],
+    "postcode": "W1T 6BN",
+    "rawText": "21 Conway Street, Fitzrovia, London W1T 6BN, UK",
+    "canonical": {
+      "tokens": [
+        "conway",
+        "street",
+        "fitzrovia",
+        "london"
+      ],
+      "bigrams": [
+        "conway street",
+        "street fitzrovia",
+        "fitzrovia london"
+      ],
+      "postcodeOutward": "W1T",
+      "postcodeInward": "6BN",
+      "numbers": [
+        "21"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-034",
+    "type": "EMBASSY",
+    "addressLines": [
+      "167 High Holborn",
+      "St Giles"
+    ],
+    "postcode": "WC1V 6PA",
+    "rawText": "167 High Holborn, St Giles, London WC1V 6PA, UK",
+    "canonical": {
+      "tokens": [
+        "high",
+        "holborn",
+        "st",
+        "giles",
+        "london"
+      ],
+      "bigrams": [
+        "high holborn",
+        "holborn st",
+        "st giles",
+        "giles london"
+      ],
+      "postcodeOutward": "WC1V",
+      "postcodeInward": "6PA",
+      "numbers": [
+        "167"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-035",
+    "type": "EMBASSY",
+    "addressLines": [
+      "13 St James's Square",
+      "St James's"
+    ],
+    "postcode": "SW1Y 4LB",
+    "rawText": "13 St James's Square, St James's, London SW1Y 4LB, UK",
+    "canonical": {
+      "tokens": [
+        "st",
+        "james",
+        "square",
+        "london"
+      ],
+      "bigrams": [
+        "st james",
+        "james square",
+        "square london"
+      ],
+      "postcodeOutward": "SW1Y",
+      "postcodeInward": "4LB",
+      "numbers": [
+        "13"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-036",
+    "type": "EMBASSY",
+    "addressLines": [
+      "26-30 Kensington Palace Gardens",
+      "Notting Hill Gate"
+    ],
+    "postcode": "W8 4QY",
+    "rawText": "26-30 Kensington Palace Gardens, Notting Hill Gate, London W8 4QY, UK",
+    "canonical": {
+      "tokens": [
+        "kensington",
+        "palace",
+        "gardens",
+        "notting",
+        "hill",
+        "gate",
+        "london"
+      ],
+      "bigrams": [
+        "kensington palace",
+        "palace gardens",
+        "gardens notting",
+        "notting hill",
+        "hill gate",
+        "gate london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4QY",
+      "numbers": [
+        "26",
+        "30"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-037",
+    "type": "EMBASSY",
+    "addressLines": [
+      "55 Sloane Street",
+      "Knightsbridge"
+    ],
+    "postcode": "SW1X 9SR",
+    "rawText": "55 Sloane Street, Knightsbridge, London SW1X 9SR, UK",
+    "canonical": {
+      "tokens": [
+        "sloane",
+        "street",
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "sloane street",
+        "street knightsbridge",
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "9SR",
+      "numbers": [
+        "55"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-038",
+    "type": "EMBASSY",
+    "addressLines": [
+      "1 Collingham Gardens",
+      "South Kensington"
+    ],
+    "postcode": "SW5 0HW",
+    "rawText": "1 Collingham Gardens, South Kensington, London SW5 0HW, UK",
+    "canonical": {
+      "tokens": [
+        "collingham",
+        "gardens",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "collingham gardens",
+        "gardens south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW5",
+      "postcodeInward": "0HW",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-039",
+    "type": "EMBASSY",
+    "addressLines": [
+      "81 Cromwell Road",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5BW",
+    "rawText": "81 Cromwell Road, South Kensington, London SW7 5BW, UK",
+    "canonical": {
+      "tokens": [
+        "cromwell",
+        "road",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "cromwell road",
+        "road south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5BW",
+      "numbers": [
+        "81"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-040",
+    "type": "EMBASSY",
+    "addressLines": [
+      "3 Hans Crescent",
+      "Knightsbridge"
+    ],
+    "postcode": "SW1X 0LN",
+    "rawText": "3 Hans Crescent, Knightsbridge, London SW1X 0LN, UK",
+    "canonical": {
+      "tokens": [
+        "hans",
+        "crescent",
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "hans crescent",
+        "crescent knightsbridge",
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "0LN",
+      "numbers": [
+        "3"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-041",
+    "type": "EMBASSY",
+    "addressLines": [
+      "26 South Street",
+      "Mayfair"
+    ],
+    "postcode": "W1K 1DW",
+    "rawText": "26 South Street, Mayfair, London W1K 1DW, UK",
+    "canonical": {
+      "tokens": [
+        "south",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "south street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1K",
+      "postcodeInward": "1DW",
+      "numbers": [
+        "26"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-042",
+    "type": "EMBASSY",
+    "addressLines": [
+      "8 Dorset Square",
+      "Marylebone"
+    ],
+    "postcode": "NW1 6PU",
+    "rawText": "8 Dorset Square, Marylebone, London NW1 6PU, UK",
+    "canonical": {
+      "tokens": [
+        "dorset",
+        "square",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "dorset square",
+        "square marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "NW1",
+      "postcodeInward": "6PU",
+      "numbers": [
+        "8"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-043",
+    "type": "EMBASSY",
+    "addressLines": [
+      "13 Park Place",
+      "St James's"
+    ],
+    "postcode": "SW1A 1LP",
+    "rawText": "13 Park Place, St James's, London SW1A 1LP, UK",
+    "canonical": {
+      "tokens": [
+        "park",
+        "place",
+        "st",
+        "james",
+        "london"
+      ],
+      "bigrams": [
+        "park place",
+        "place st",
+        "st james",
+        "james london"
+      ],
+      "postcodeOutward": "SW1A",
+      "postcodeInward": "1LP",
+      "numbers": [
+        "13"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-044",
+    "type": "EMBASSY",
+    "addressLines": [
+      "96 White Lion Street",
+      "Islington"
+    ],
+    "postcode": "N1 9PF",
+    "rawText": "96 White Lion Street, Islington, London N1 9PF, UK",
+    "canonical": {
+      "tokens": [
+        "white",
+        "lion",
+        "street",
+        "islington",
+        "london"
+      ],
+      "bigrams": [
+        "white lion",
+        "lion street",
+        "street islington",
+        "islington london"
+      ],
+      "postcodeOutward": "N1",
+      "postcodeInward": "9PF",
+      "numbers": [
+        "96"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-045",
+    "type": "EMBASSY",
+    "addressLines": [
+      "44 Queen's Gate Terrace",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5PJ",
+    "rawText": "44 Queen's Gate Terrace, South Kensington, London SW7 5PJ, UK",
+    "canonical": {
+      "tokens": [
+        "queen",
+        "gate",
+        "terrace",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "queen gate",
+        "gate terrace",
+        "terrace south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5PJ",
+      "numbers": [
+        "44"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-046",
+    "type": "EMBASSY",
+    "addressLines": [
+      "20 Buckingham Gate",
+      "Westminster"
+    ],
+    "postcode": "SW1E 6LB",
+    "rawText": "20 Buckingham Gate, Westminster, London SW1E 6LB, UK",
+    "canonical": {
+      "tokens": [
+        "buckingham",
+        "gate",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "buckingham gate",
+        "gate westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1E",
+      "postcodeInward": "6LB",
+      "numbers": [
+        "20"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-047",
+    "type": "EMBASSY",
+    "addressLines": [
+      "17 Princes Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 1PZ",
+    "rawText": "17 Princes Gate, South Kensington, London SW7 1PZ, UK",
+    "canonical": {
+      "tokens": [
+        "princes",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "princes gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "1PZ",
+      "numbers": [
+        "17"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-048",
+    "type": "EMBASSY",
+    "addressLines": [
+      "34 Hyde Park Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5DN",
+    "rawText": "34 Hyde Park Gate, South Kensington, London SW7 5DN, UK",
+    "canonical": {
+      "tokens": [
+        "hyde",
+        "park",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "hyde park",
+        "park gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5DN",
+      "numbers": [
+        "34"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-049",
+    "type": "EMBASSY",
+    "addressLines": [
+      "38 Chesham Place",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8HW",
+    "rawText": "38 Chesham Place, Belgravia, London SW1X 8HW, UK",
+    "canonical": {
+      "tokens": [
+        "chesham",
+        "place",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "chesham place",
+        "place belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8HW",
+      "numbers": [
+        "38"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-050",
+    "type": "EMBASSY",
+    "addressLines": [
+      "58 Knightsbridge",
+      "Knightsbridge"
+    ],
+    "postcode": "SW1X 7JT",
+    "rawText": "58 Knightsbridge, Knightsbridge, London SW1X 7JT, UK",
+    "canonical": {
+      "tokens": [
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "7JT",
+      "numbers": [
+        "58"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-051",
+    "type": "EMBASSY",
+    "addressLines": [
+      "27 Elvaston Place",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5NL",
+    "rawText": "27 Elvaston Place, South Kensington, London SW7 5NL, UK",
+    "canonical": {
+      "tokens": [
+        "elvaston",
+        "place",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "elvaston place",
+        "place south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5NL",
+      "numbers": [
+        "27"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-052",
+    "type": "EMBASSY",
+    "addressLines": [
+      "92 Ledbury Road",
+      "Bayswater"
+    ],
+    "postcode": "W11 2AH",
+    "rawText": "92 Ledbury Road, Bayswater, London W11 2AH, UK",
+    "canonical": {
+      "tokens": [
+        "ledbury",
+        "road",
+        "bayswater",
+        "london"
+      ],
+      "bigrams": [
+        "ledbury road",
+        "road bayswater",
+        "bayswater london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "2AH",
+      "numbers": [
+        "92"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-053",
+    "type": "EMBASSY",
+    "addressLines": [
+      "20 St. George's Square",
+      "Pimlico"
+    ],
+    "postcode": "SW1V 2HP",
+    "rawText": "20 St. George's Square, Pimlico, London SW1V 2HP, UK",
+    "canonical": {
+      "tokens": [
+        "st",
+        "george",
+        "square",
+        "pimlico",
+        "london"
+      ],
+      "bigrams": [
+        "st george",
+        "george square",
+        "square pimlico",
+        "pimlico london"
+      ],
+      "postcodeOutward": "SW1V",
+      "postcodeInward": "2HP",
+      "numbers": [
+        "20"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-054",
+    "type": "EMBASSY",
+    "addressLines": [
+      "23 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8PZ",
+    "rawText": "23 Belgrave Square, Belgravia, London SW1X 8PZ, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8PZ",
+      "numbers": [
+        "23"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-055",
+    "type": "EMBASSY",
+    "addressLines": [
+      "13 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8PN",
+    "rawText": "13 Belgrave Square, Belgravia, London SW1X 8PN, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8PN",
+      "numbers": [
+        "13"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-056",
+    "type": "EMBASSY",
+    "addressLines": [
+      "1A Holland Park",
+      "Holland Park"
+    ],
+    "postcode": "W11 3TP",
+    "rawText": "1A Holland Park, Holland Park, London W11 3TP, UK",
+    "canonical": {
+      "tokens": [
+        "1a",
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "1a holland",
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "3TP",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-057",
+    "type": "EMBASSY",
+    "addressLines": [
+      "45 Bedford Row",
+      "Holborn"
+    ],
+    "postcode": "WC1R 4LN",
+    "rawText": "45 Bedford Row, Holborn, London WC1R 4LN, UK",
+    "canonical": {
+      "tokens": [
+        "bedford",
+        "row",
+        "holborn",
+        "london"
+      ],
+      "bigrams": [
+        "bedford row",
+        "row holborn",
+        "holborn london"
+      ],
+      "postcodeOutward": "WC1R",
+      "postcodeInward": "4LN",
+      "numbers": [
+        "45"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-058",
+    "type": "EMBASSY",
+    "addressLines": [
+      "105A Westbourne Grove",
+      "Notting Hill"
+    ],
+    "postcode": "W2 4UW",
+    "rawText": "105A Westbourne Grove, Notting Hill, London W2 4UW, UK",
+    "canonical": {
+      "tokens": [
+        "105a",
+        "westbourne",
+        "grove",
+        "notting",
+        "hill",
+        "london"
+      ],
+      "bigrams": [
+        "105a westbourne",
+        "westbourne grove",
+        "grove notting",
+        "notting hill",
+        "hill london"
+      ],
+      "postcodeOutward": "W2",
+      "postcodeInward": "4UW",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-059",
+    "type": "EMBASSY",
+    "addressLines": [
+      "239 Old Marylebone Road",
+      "Marylebone"
+    ],
+    "postcode": "NW1 5QT",
+    "rawText": "239 Old Marylebone Road, Marylebone, London NW1 5QT, UK",
+    "canonical": {
+      "tokens": [
+        "old",
+        "marylebone",
+        "road",
+        "london"
+      ],
+      "bigrams": [
+        "old marylebone",
+        "marylebone road",
+        "road london"
+      ],
+      "postcodeOutward": "NW1",
+      "postcodeInward": "5QT",
+      "numbers": [
+        "239"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-060",
+    "type": "EMBASSY",
+    "addressLines": [
+      "3 Palace Court",
+      "Bayswater"
+    ],
+    "postcode": "W2 4LP",
+    "rawText": "3 Palace Court, Bayswater, London W2 4LP, UK",
+    "canonical": {
+      "tokens": [
+        "palace",
+        "court",
+        "bayswater",
+        "london"
+      ],
+      "bigrams": [
+        "palace court",
+        "court bayswater",
+        "bayswater london"
+      ],
+      "postcodeOutward": "W2",
+      "postcodeInward": "4LP",
+      "numbers": [
+        "3"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-061",
+    "type": "EMBASSY",
+    "addressLines": [
+      "21 Bloomsbury Way",
+      "Holborn"
+    ],
+    "postcode": "WC1A 2TH",
+    "rawText": "21 Bloomsbury Way, Holborn, London WC1A 2TH, UK",
+    "canonical": {
+      "tokens": [
+        "bloomsbury",
+        "way",
+        "holborn",
+        "london"
+      ],
+      "bigrams": [
+        "bloomsbury way",
+        "way holborn",
+        "holborn london"
+      ],
+      "postcodeOutward": "WC1A",
+      "postcodeInward": "2TH",
+      "numbers": [
+        "21"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-062",
+    "type": "EMBASSY",
+    "addressLines": [
+      "54 Parkside",
+      "Wimbledon"
+    ],
+    "postcode": "SW19 5NE",
+    "rawText": "54 Parkside, Wimbledon, London SW19 5NE, UK",
+    "canonical": {
+      "tokens": [
+        "parkside",
+        "wimbledon",
+        "london"
+      ],
+      "bigrams": [
+        "parkside wimbledon",
+        "wimbledon london"
+      ],
+      "postcodeOutward": "SW19",
+      "postcodeInward": "5NE",
+      "numbers": [
+        "54"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-063",
+    "type": "EMBASSY",
+    "addressLines": [
+      "4th Floor 136",
+      "Baker Street",
+      "Marylebone"
+    ],
+    "postcode": "W1U 6UD",
+    "rawText": "4th Floor 136, Baker Street, Marylebone, London W1U 6UD, UK",
+    "canonical": {
+      "tokens": [
+        "4th",
+        "floor",
+        "baker",
+        "street",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "4th floor",
+        "floor baker",
+        "baker street",
+        "street marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1U",
+      "postcodeInward": "6UD",
+      "numbers": [
+        "136"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-064",
+    "type": "EMBASSY",
+    "addressLines": [
+      "35 Eaton Place",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8BY",
+    "rawText": "35 Eaton Place, Belgravia, London SW1X 8BY, UK",
+    "canonical": {
+      "tokens": [
+        "eaton",
+        "place",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "eaton place",
+        "place belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8BY",
+      "numbers": [
+        "35"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-065",
+    "type": "EMBASSY",
+    "addressLines": [
+      "2A Hans Street",
+      "Knightsbridge"
+    ],
+    "postcode": "SW1X 0JE",
+    "rawText": "2A Hans Street, Knightsbridge, London SW1X 0JE, UK",
+    "canonical": {
+      "tokens": [
+        "2a",
+        "hans",
+        "street",
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "2a hans",
+        "hans street",
+        "street knightsbridge",
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "0JE",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-066",
+    "type": "EMBASSY",
+    "addressLines": [
+      "India House",
+      "Aldwych"
+    ],
+    "postcode": "WC2B 4NA",
+    "rawText": "India House, Aldwych, London WC2B 4NA, UK",
+    "canonical": {
+      "tokens": [
+        "india",
+        "house",
+        "aldwych",
+        "london"
+      ],
+      "bigrams": [
+        "india house",
+        "house aldwych",
+        "aldwych london"
+      ],
+      "postcodeOutward": "WC2B",
+      "postcodeInward": "4NA",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-067",
+    "type": "EMBASSY",
+    "addressLines": [
+      "30 Great Peter Street",
+      "Westminster"
+    ],
+    "postcode": "SW1P 2BU",
+    "rawText": "30 Great Peter Street, Westminster, London SW1P 2BU, UK",
+    "canonical": {
+      "tokens": [
+        "great",
+        "peter",
+        "street",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "great peter",
+        "peter street",
+        "street westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1P",
+      "postcodeInward": "2BU",
+      "numbers": [
+        "30"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-068",
+    "type": "EMBASSY",
+    "addressLines": [
+      "16 Prince's Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 1PT",
+    "rawText": "16 Prince's Gate, South Kensington, London SW7 1PT, UK",
+    "canonical": {
+      "tokens": [
+        "prince",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "prince gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "1PT",
+      "numbers": [
+        "16"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-069",
+    "type": "EMBASSY",
+    "addressLines": [
+      "21 Queen's Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5JE",
+    "rawText": "21 Queen's Gate, South Kensington, London SW7 5JE, UK",
+    "canonical": {
+      "tokens": [
+        "queen",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "queen gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5JE",
+      "numbers": [
+        "21"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-070",
+    "type": "EMBASSY",
+    "addressLines": [
+      "17 Grosvenor Place",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 7HR",
+    "rawText": "17 Grosvenor Place, Belgravia, London SW1X 7HR, UK",
+    "canonical": {
+      "tokens": [
+        "grosvenor",
+        "place",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "grosvenor place",
+        "place belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "7HR",
+      "numbers": [
+        "17"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-071",
+    "type": "EMBASSY",
+    "addressLines": [
+      "2 Palace Green",
+      "South Kensington"
+    ],
+    "postcode": "W8 4QB",
+    "rawText": "2 Palace Green, South Kensington, London W8 4QB, UK",
+    "canonical": {
+      "tokens": [
+        "palace",
+        "green",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "palace green",
+        "green south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4QB",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-072",
+    "type": "EMBASSY",
+    "addressLines": [
+      "14 Three Kings Yard",
+      "Mayfair"
+    ],
+    "postcode": "W1K 4EH",
+    "rawText": "14 Three Kings Yard, Mayfair, London W1K 4EH, UK",
+    "canonical": {
+      "tokens": [
+        "three",
+        "kings",
+        "yard",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "three kings",
+        "kings yard",
+        "yard mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1K",
+      "postcodeInward": "4EH",
+      "numbers": [
+        "14"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-073",
+    "type": "EMBASSY",
+    "addressLines": [
+      "2 Upper Belgrave Street",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8BJ",
+    "rawText": "2 Upper Belgrave Street, Belgravia, London SW1X 8BJ, UK",
+    "canonical": {
+      "tokens": [
+        "upper",
+        "belgrave",
+        "street",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "upper belgrave",
+        "belgrave street",
+        "street belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8BJ",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-074",
+    "type": "EMBASSY",
+    "addressLines": [
+      "1-2 Prince Consort Road",
+      "South Kensington"
+    ],
+    "postcode": "SW7 2BZ",
+    "rawText": "1-2 Prince Consort Road, South Kensington, London SW7 2BZ, UK",
+    "canonical": {
+      "tokens": [
+        "prince",
+        "consort",
+        "road",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "prince consort",
+        "consort road",
+        "road south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "2BZ",
+      "numbers": [
+        "1",
+        "2"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-075",
+    "type": "EMBASSY",
+    "addressLines": [
+      "101\u2013104 Piccadilly",
+      "Mayfair"
+    ],
+    "postcode": "W1J 7JT",
+    "rawText": "101\u2013104 Piccadilly, Mayfair, London W1J 7JT, UK",
+    "canonical": {
+      "tokens": [
+        "piccadilly",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "piccadilly mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1J",
+      "postcodeInward": "7JT",
+      "numbers": [
+        "101",
+        "104"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-076",
+    "type": "EMBASSY",
+    "addressLines": [
+      "6 Upper Phillimore Gardens",
+      "Holland Park"
+    ],
+    "postcode": "W8 7HA",
+    "rawText": "6 Upper Phillimore Gardens, Holland Park, London W8 7HA, UK",
+    "canonical": {
+      "tokens": [
+        "upper",
+        "phillimore",
+        "gardens",
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "upper phillimore",
+        "phillimore gardens",
+        "gardens holland",
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "7HA",
+      "numbers": [
+        "6"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-077",
+    "type": "EMBASSY",
+    "addressLines": [
+      "125 Pall Mall",
+      "St James's"
+    ],
+    "postcode": "SW1Y 5EA",
+    "rawText": "125 Pall Mall, St James's, London SW1Y 5EA, UK",
+    "canonical": {
+      "tokens": [
+        "pall",
+        "mall",
+        "st",
+        "james",
+        "london"
+      ],
+      "bigrams": [
+        "pall mall",
+        "mall st",
+        "st james",
+        "james london"
+      ],
+      "postcodeOutward": "SW1Y",
+      "postcodeInward": "5EA",
+      "numbers": [
+        "125"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-078",
+    "type": "EMBASSY",
+    "addressLines": [
+      "45 Portland Place",
+      "Marylebone"
+    ],
+    "postcode": "W1B 1AS",
+    "rawText": "45 Portland Place, Marylebone, London W1B 1AS, UK",
+    "canonical": {
+      "tokens": [
+        "portland",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "portland place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1B",
+      "postcodeInward": "1AS",
+      "numbers": [
+        "45"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-079",
+    "type": "EMBASSY",
+    "addressLines": [
+      "8 John Street",
+      "Holborn"
+    ],
+    "postcode": "WC1N 2ES",
+    "rawText": "8 John Street, Holborn, London WC1N 2ES, UK",
+    "canonical": {
+      "tokens": [
+        "john",
+        "street",
+        "holborn",
+        "london"
+      ],
+      "bigrams": [
+        "john street",
+        "street holborn",
+        "holborn london"
+      ],
+      "postcodeOutward": "WC1N",
+      "postcodeInward": "2ES",
+      "numbers": [
+        "8"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-080",
+    "type": "EMBASSY",
+    "addressLines": [
+      "2 Albert Gate",
+      "Knightsbridge"
+    ],
+    "postcode": "SW1X 7JU",
+    "rawText": "2 Albert Gate, Knightsbridge, London SW1X 7JU, UK",
+    "canonical": {
+      "tokens": [
+        "albert",
+        "gate",
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "albert gate",
+        "gate knightsbridge",
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "7JU",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-081",
+    "type": "EMBASSY",
+    "addressLines": [
+      "Ascot House",
+      "119 Crawford Street",
+      "Marylebone"
+    ],
+    "postcode": "W1U 6BJ",
+    "rawText": "Ascot House, 119 Crawford Street, Marylebone, London W1U 6BJ, UK",
+    "canonical": {
+      "tokens": [
+        "ascot",
+        "house",
+        "crawford",
+        "street",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "ascot house",
+        "house crawford",
+        "crawford street",
+        "street marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1U",
+      "postcodeInward": "6BJ",
+      "numbers": [
+        "119"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-082",
+    "type": "EMBASSY",
+    "addressLines": [
+      "49 Porchester Terrace",
+      "Bayswater"
+    ],
+    "postcode": "W2 3TS",
+    "rawText": "49 Porchester Terrace, Bayswater, London W2 3TS, UK",
+    "canonical": {
+      "tokens": [
+        "porchester",
+        "terrace",
+        "bayswater",
+        "london"
+      ],
+      "bigrams": [
+        "porchester terrace",
+        "terrace bayswater",
+        "bayswater london"
+      ],
+      "postcodeOutward": "W2",
+      "postcodeInward": "3TS",
+      "numbers": [
+        "49"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-083",
+    "type": "EMBASSY",
+    "addressLines": [
+      "45 Nottingham Place",
+      "Marylebone"
+    ],
+    "postcode": "W1U 5LY",
+    "rawText": "45 Nottingham Place, Marylebone, London W1U 5LY, UK",
+    "canonical": {
+      "tokens": [
+        "nottingham",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "nottingham place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1U",
+      "postcodeInward": "5LY",
+      "numbers": [
+        "45"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-084",
+    "type": "EMBASSY",
+    "addressLines": [
+      "21 Kensington Palace Gardens",
+      "Holland Park"
+    ],
+    "postcode": "W8 4QN",
+    "rawText": "21 Kensington Palace Gardens, Holland Park, London W8 4QN, UK",
+    "canonical": {
+      "tokens": [
+        "kensington",
+        "palace",
+        "gardens",
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "kensington palace",
+        "palace gardens",
+        "gardens holland",
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4QN",
+      "numbers": [
+        "21"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-085",
+    "type": "EMBASSY",
+    "addressLines": [
+      "7 Chesham Place",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8HN",
+    "rawText": "7 Chesham Place, Belgravia, London SW1X 8HN, UK",
+    "canonical": {
+      "tokens": [
+        "chesham",
+        "place",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "chesham place",
+        "place belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8HN",
+      "numbers": [
+        "7"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-086",
+    "type": "EMBASSY",
+    "addressLines": [
+      "23 Fitzroy Square",
+      "Fitzrovia"
+    ],
+    "postcode": "W1T 6EW",
+    "rawText": "23 Fitzroy Square, Fitzrovia, London W1T 6EW, UK",
+    "canonical": {
+      "tokens": [
+        "fitzroy",
+        "square",
+        "fitzrovia",
+        "london"
+      ],
+      "bigrams": [
+        "fitzroy square",
+        "square fitzrovia",
+        "fitzrovia london"
+      ],
+      "postcodeOutward": "W1T",
+      "postcodeInward": "6EW",
+      "numbers": [
+        "23"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-087",
+    "type": "EMBASSY",
+    "addressLines": [
+      "15 Knightsbridge"
+    ],
+    "postcode": "SW1X 7LY",
+    "rawText": "15 Knightsbridge, London SW1X 7LY, UK",
+    "canonical": {
+      "tokens": [
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "7LY",
+      "numbers": [
+        "15"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-088",
+    "type": "EMBASSY",
+    "addressLines": [
+      "2 Bessborough Gardens",
+      "Pimlico"
+    ],
+    "postcode": "SW1V 2JE",
+    "rawText": "2 Bessborough Gardens, Pimlico, London SW1V 2JE, UK",
+    "canonical": {
+      "tokens": [
+        "bessborough",
+        "gardens",
+        "pimlico",
+        "london"
+      ],
+      "bigrams": [
+        "bessborough gardens",
+        "gardens pimlico",
+        "pimlico london"
+      ],
+      "postcodeOutward": "SW1V",
+      "postcodeInward": "2JE",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-089",
+    "type": "EMBASSY",
+    "addressLines": [
+      "27 Wilton Crescent",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8SD",
+    "rawText": "27 Wilton Crescent, Belgravia, London SW1X 8SD, UK",
+    "canonical": {
+      "tokens": [
+        "wilton",
+        "crescent",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "wilton crescent",
+        "crescent belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8SD",
+      "numbers": [
+        "27"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-090",
+    "type": "EMBASSY",
+    "addressLines": [
+      "36 John Street",
+      "Holborn"
+    ],
+    "postcode": "WC1N 2AT",
+    "rawText": "36 John Street, Holborn, London WC1N 2AT, UK",
+    "canonical": {
+      "tokens": [
+        "john",
+        "street",
+        "holborn",
+        "london"
+      ],
+      "bigrams": [
+        "john street",
+        "street holborn",
+        "holborn london"
+      ],
+      "postcodeOutward": "WC1N",
+      "postcodeInward": "2AT",
+      "numbers": [
+        "36"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-091",
+    "type": "EMBASSY",
+    "addressLines": [
+      "45 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8QT",
+    "rawText": "45 Belgrave Square, Belgravia, London SW1X 8QT, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8QT",
+      "numbers": [
+        "45"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-092",
+    "type": "EMBASSY",
+    "addressLines": [
+      "Malta House",
+      "36-38 Piccadilly",
+      "Mayfair"
+    ],
+    "postcode": "W1J 0LE",
+    "rawText": "Malta House, 36-38 Piccadilly, Mayfair, London W1J 0LE, UK",
+    "canonical": {
+      "tokens": [
+        "malta",
+        "house",
+        "piccadilly",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "malta house",
+        "house piccadilly",
+        "piccadilly mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1J",
+      "postcodeInward": "0LE",
+      "numbers": [
+        "36",
+        "38"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-093",
+    "type": "EMBASSY",
+    "addressLines": [
+      "111 Baker Street",
+      "Marylebone"
+    ],
+    "postcode": "W1U 6SG",
+    "rawText": "111 Baker Street, Marylebone, London W1U 6SG, UK",
+    "canonical": {
+      "tokens": [
+        "baker",
+        "street",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "baker street",
+        "street marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1U",
+      "postcodeInward": "6SG",
+      "numbers": [
+        "111"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-094",
+    "type": "EMBASSY",
+    "addressLines": [
+      "32-33 Elvaston Place",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5NW",
+    "rawText": "32-33 Elvaston Place, South Kensington, London SW7 5NW, UK",
+    "canonical": {
+      "tokens": [
+        "elvaston",
+        "place",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "elvaston place",
+        "place south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5NW",
+      "numbers": [
+        "32",
+        "33"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-095",
+    "type": "EMBASSY",
+    "addressLines": [
+      "16 St George Street",
+      "Mayfair"
+    ],
+    "postcode": "W1S 1FD",
+    "rawText": "16 St George Street, Mayfair, London W1S 1FD, UK",
+    "canonical": {
+      "tokens": [
+        "st",
+        "george",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "st george",
+        "george street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1S",
+      "postcodeInward": "1FD",
+      "numbers": [
+        "16"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-096",
+    "type": "EMBASSY",
+    "addressLines": [
+      "5 Dolphin Square",
+      "Edensor Road"
+    ],
+    "postcode": "W4 2ST",
+    "rawText": "5 Dolphin Square, Edensor Road, London W4 2ST, UK",
+    "canonical": {
+      "tokens": [
+        "dolphin",
+        "square",
+        "edensor",
+        "road",
+        "london"
+      ],
+      "bigrams": [
+        "dolphin square",
+        "square edensor",
+        "edensor road",
+        "road london"
+      ],
+      "postcodeOutward": "W4",
+      "postcodeInward": "2ST",
+      "numbers": [
+        "5"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-097",
+    "type": "EMBASSY",
+    "addressLines": [
+      "7 Upper Grosvenor Street",
+      "Mayfair"
+    ],
+    "postcode": "W1K 2LX",
+    "rawText": "7 Upper Grosvenor Street, Mayfair, London W1K 2LX, UK",
+    "canonical": {
+      "tokens": [
+        "upper",
+        "grosvenor",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "upper grosvenor",
+        "grosvenor street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1K",
+      "postcodeInward": "2LX",
+      "numbers": [
+        "7"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-098",
+    "type": "EMBASSY",
+    "addressLines": [
+      "7-8 Kensington Court",
+      "Kensington"
+    ],
+    "postcode": "W8 5DL",
+    "rawText": "7-8 Kensington Court, Kensington, London W8 5DL, UK",
+    "canonical": {
+      "tokens": [
+        "kensington",
+        "court",
+        "london"
+      ],
+      "bigrams": [
+        "kensington court",
+        "court london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "5DL",
+      "numbers": [
+        "7",
+        "8"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-099",
+    "type": "EMBASSY",
+    "addressLines": [
+      "18 Callcott Street"
+    ],
+    "postcode": "W8 7SU",
+    "rawText": "18 Callcott Street, London W8 7SU, UK",
+    "canonical": {
+      "tokens": [
+        "callcott",
+        "street",
+        "london"
+      ],
+      "bigrams": [
+        "callcott street",
+        "street london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "7SU",
+      "numbers": [
+        "18"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-100",
+    "type": "EMBASSY",
+    "addressLines": [
+      "49 Queen's Gate Gardens",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5NE",
+    "rawText": "49 Queen's Gate Gardens, South Kensington, London SW7 5NE, UK",
+    "canonical": {
+      "tokens": [
+        "queen",
+        "gate",
+        "gardens",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "queen gate",
+        "gate gardens",
+        "gardens south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5NE",
+      "numbers": [
+        "49"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-101",
+    "type": "EMBASSY",
+    "addressLines": [
+      "21 Fitzroy Square",
+      "Fitzrovia"
+    ],
+    "postcode": "W1T 6EL",
+    "rawText": "21 Fitzroy Square, Fitzrovia, London W1T 6EL, UK",
+    "canonical": {
+      "tokens": [
+        "fitzroy",
+        "square",
+        "fitzrovia",
+        "london"
+      ],
+      "bigrams": [
+        "fitzroy square",
+        "square fitzrovia",
+        "fitzrovia london"
+      ],
+      "postcodeOutward": "W1T",
+      "postcodeInward": "6EL",
+      "numbers": [
+        "21"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-102",
+    "type": "EMBASSY",
+    "addressLines": [
+      "19A Charles Street",
+      "Mayfair"
+    ],
+    "postcode": "W1J 5DX",
+    "rawText": "19A Charles Street, Mayfair, London W1J 5DX, UK",
+    "canonical": {
+      "tokens": [
+        "19a",
+        "charles",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "19a charles",
+        "charles street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1J",
+      "postcodeInward": "5DX",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-103",
+    "type": "EMBASSY",
+    "addressLines": [
+      "12A Kensington Palace Gardens"
+    ],
+    "postcode": "W8 4QU",
+    "rawText": "12A Kensington Palace Gardens, London W8 4QU, UK",
+    "canonical": {
+      "tokens": [
+        "12a",
+        "kensington",
+        "palace",
+        "gardens",
+        "london"
+      ],
+      "bigrams": [
+        "12a kensington",
+        "kensington palace",
+        "palace gardens",
+        "gardens london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4QU",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-104",
+    "type": "EMBASSY",
+    "addressLines": [
+      "38 Hyde Park Gate",
+      "Kensington"
+    ],
+    "postcode": "SW7 5DP",
+    "rawText": "38 Hyde Park Gate, Kensington, London SW7 5DP, UK",
+    "canonical": {
+      "tokens": [
+        "hyde",
+        "park",
+        "gate",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "hyde park",
+        "park gate",
+        "gate kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5DP",
+      "numbers": [
+        "38"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-105",
+    "type": "EMBASSY",
+    "addressLines": [
+      "New Zealand House",
+      "80 Haymarket",
+      "St. James's"
+    ],
+    "postcode": "SW1Y 4TQ",
+    "rawText": "New Zealand House, 80 Haymarket, St. James's, London SW1Y 4TQ, UK",
+    "canonical": {
+      "tokens": [
+        "new",
+        "zealand",
+        "house",
+        "haymarket",
+        "st",
+        "james",
+        "london"
+      ],
+      "bigrams": [
+        "new zealand",
+        "zealand house",
+        "house haymarket",
+        "haymarket st",
+        "st james",
+        "james london"
+      ],
+      "postcodeOutward": "SW1Y",
+      "postcodeInward": "4TQ",
+      "numbers": [
+        "80"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-106",
+    "type": "EMBASSY",
+    "addressLines": [
+      "11 Gloucester Place",
+      "Marylebone"
+    ],
+    "postcode": "W1U 8HR",
+    "rawText": "11 Gloucester Place, Marylebone, London W1U 8HR, UK",
+    "canonical": {
+      "tokens": [
+        "gloucester",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "gloucester place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1U",
+      "postcodeInward": "8HR",
+      "numbers": [
+        "11"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-107",
+    "type": "EMBASSY",
+    "addressLines": [
+      "9 Northumberland Avenue",
+      "Westminster"
+    ],
+    "postcode": "WC2N 5BX",
+    "rawText": "9 Northumberland Avenue, Westminster, London WC2N 5BX, UK",
+    "canonical": {
+      "tokens": [
+        "northumberland",
+        "avenue",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "northumberland avenue",
+        "avenue westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "WC2N",
+      "postcodeInward": "5BX",
+      "numbers": [
+        "9"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-108",
+    "type": "EMBASSY",
+    "addressLines": [
+      "73 Gunnersbury Avenue"
+    ],
+    "postcode": "W5 4LP",
+    "rawText": "73 Gunnersbury Avenue, London W5 4LP, UK",
+    "canonical": {
+      "tokens": [
+        "gunnersbury",
+        "avenue",
+        "london"
+      ],
+      "bigrams": [
+        "gunnersbury avenue",
+        "avenue london"
+      ],
+      "postcodeOutward": "W5",
+      "postcodeInward": "4LP",
+      "numbers": [
+        "73"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-109",
+    "type": "EMBASSY",
+    "addressLines": [
+      "64-65 Vincent Square",
+      "Westminster"
+    ],
+    "postcode": "SW1P 2NU",
+    "rawText": "64-65 Vincent Square, Westminster, London SW1P 2NU, UK",
+    "canonical": {
+      "tokens": [
+        "vincent",
+        "square",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "vincent square",
+        "square westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1P",
+      "postcodeInward": "2NU",
+      "numbers": [
+        "64",
+        "65"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-110",
+    "type": "EMBASSY",
+    "addressLines": [
+      "25 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8QD",
+    "rawText": "25 Belgrave Square, Belgravia, London SW1X 8QD, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8QD",
+      "numbers": [
+        "25"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-111",
+    "type": "EMBASSY",
+    "addressLines": [
+      "167 Queen's Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5HE",
+    "rawText": "167 Queen's Gate, South Kensington, London SW7 5HE, UK",
+    "canonical": {
+      "tokens": [
+        "queen",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "queen gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5HE",
+      "numbers": [
+        "167"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-112",
+    "type": "EMBASSY",
+    "addressLines": [
+      "34-36 Lowndes Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 9JN",
+    "rawText": "34-36 Lowndes Square, Belgravia, London SW1X 9JN, UK",
+    "canonical": {
+      "tokens": [
+        "lowndes",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "lowndes square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "9JN",
+      "numbers": [
+        "34",
+        "36"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-113",
+    "type": "EMBASSY",
+    "addressLines": [
+      "40 Hertford Street",
+      "Mayfair"
+    ],
+    "postcode": "W1J 7SH",
+    "rawText": "40 Hertford Street, Mayfair, London W1J 7SH, UK",
+    "canonical": {
+      "tokens": [
+        "hertford",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "hertford street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1J",
+      "postcodeInward": "7SH",
+      "numbers": [
+        "40"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-114",
+    "type": "EMBASSY",
+    "addressLines": [
+      "81 Cromwell Road",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5BW",
+    "rawText": "81 Cromwell Road, South Kensington, London SW7 5BW, UK",
+    "canonical": {
+      "tokens": [
+        "cromwell",
+        "road",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "cromwell road",
+        "road south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5BW",
+      "numbers": [
+        "81"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-115",
+    "type": "EMBASSY",
+    "addressLines": [
+      "52 Sloane Street",
+      "Knightsbridge"
+    ],
+    "postcode": "SW1X 9SP",
+    "rawText": "52 Sloane Street, Knightsbridge, London SW1X 9SP, UK",
+    "canonical": {
+      "tokens": [
+        "sloane",
+        "street",
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "sloane street",
+        "street knightsbridge",
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "9SP",
+      "numbers": [
+        "52"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-116",
+    "type": "EMBASSY",
+    "addressLines": [
+      "6-11 Suffolk Street",
+      "Westminster"
+    ],
+    "postcode": "SW1Y 4HG",
+    "rawText": "6-11 Suffolk Street, Westminster, London SW1Y 4HG, UK",
+    "canonical": {
+      "tokens": [
+        "suffolk",
+        "street",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "suffolk street",
+        "street westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1Y",
+      "postcodeInward": "4HG",
+      "numbers": [
+        "6",
+        "11"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-117",
+    "type": "EMBASSY",
+    "addressLines": [
+      "47 Portland Place",
+      "Marylebone"
+    ],
+    "postcode": "W1B 1JH",
+    "rawText": "47 Portland Place, Marylebone, London W1B 1JH, UK",
+    "canonical": {
+      "tokens": [
+        "portland",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "portland place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1B",
+      "postcodeInward": "1JH",
+      "numbers": [
+        "47"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-118",
+    "type": "EMBASSY",
+    "addressLines": [
+      "11 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8PP",
+    "rawText": "11 Belgrave Square, Belgravia, London SW1X 8PP, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8PP",
+      "numbers": [
+        "11"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-119",
+    "type": "EMBASSY",
+    "addressLines": [
+      "1 South Audley Street",
+      "Mayfair"
+    ],
+    "postcode": "W1K 1NB",
+    "rawText": "1 South Audley Street, Mayfair, London W1K 1NB, UK",
+    "canonical": {
+      "tokens": [
+        "south",
+        "audley",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "south audley",
+        "audley street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1K",
+      "postcodeInward": "1NB",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-120",
+    "type": "EMBASSY",
+    "addressLines": [
+      "4 Palace Green",
+      "Kensington"
+    ],
+    "postcode": "W8 4QD",
+    "rawText": "4 Palace Green, Kensington, London W8 4QD, UK",
+    "canonical": {
+      "tokens": [
+        "palace",
+        "green",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "palace green",
+        "green kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4QD",
+      "numbers": [
+        "4"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-121",
+    "type": "EMBASSY",
+    "addressLines": [
+      "6/7 Kensington Palace Gardens"
+    ],
+    "postcode": "W8 4QP",
+    "rawText": "6/7 Kensington Palace Gardens, London W8 4QP, UK",
+    "canonical": {
+      "tokens": [
+        "kensington",
+        "palace",
+        "gardens",
+        "london"
+      ],
+      "bigrams": [
+        "kensington palace",
+        "palace gardens",
+        "gardens london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4QP",
+      "numbers": [
+        "6",
+        "7"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-122",
+    "type": "EMBASSY",
+    "addressLines": [
+      "120-122 Seymour Place",
+      "Marylebone"
+    ],
+    "postcode": "W1H 1NR",
+    "rawText": "120-122 Seymour Place, Marylebone, London W1H 1NR, UK",
+    "canonical": {
+      "tokens": [
+        "seymour",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "seymour place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1H",
+      "postcodeInward": "1NR",
+      "numbers": [
+        "120",
+        "122"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-123",
+    "type": "EMBASSY",
+    "addressLines": [
+      "83-86 Farringdon Street"
+    ],
+    "postcode": "EC4A 4BL",
+    "rawText": "83-86 Farringdon Street, London EC4A 4BL, UK",
+    "canonical": {
+      "tokens": [
+        "farringdon",
+        "street",
+        "london"
+      ],
+      "bigrams": [
+        "farringdon street",
+        "street london"
+      ],
+      "postcodeOutward": "EC4A",
+      "postcodeInward": "4BL",
+      "numbers": [
+        "83",
+        "86"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-124",
+    "type": "EMBASSY",
+    "addressLines": [
+      "30 Charles Street",
+      "Mayfair"
+    ],
+    "postcode": "W1J 5DZ",
+    "rawText": "30 Charles Street, Mayfair, London W1J 5DZ, UK",
+    "canonical": {
+      "tokens": [
+        "charles",
+        "street",
+        "mayfair",
+        "london"
+      ],
+      "bigrams": [
+        "charles street",
+        "street mayfair",
+        "mayfair london"
+      ],
+      "postcodeOutward": "W1J",
+      "postcodeInward": "5DZ",
+      "numbers": [
+        "30"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-125",
+    "type": "EMBASSY",
+    "addressLines": [
+      "130-132 Buckingham Palace Road",
+      "Victoria"
+    ],
+    "postcode": "SW1W 9SA",
+    "rawText": "130-132 Buckingham Palace Road, Victoria, London SW1W 9SA, UK",
+    "canonical": {
+      "tokens": [
+        "buckingham",
+        "palace",
+        "road",
+        "victoria",
+        "london"
+      ],
+      "bigrams": [
+        "buckingham palace",
+        "palace road",
+        "road victoria",
+        "victoria london"
+      ],
+      "postcodeOutward": "SW1W",
+      "postcodeInward": "9SA",
+      "numbers": [
+        "130",
+        "132"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-126",
+    "type": "EMBASSY",
+    "addressLines": [
+      "41 Eagle Street",
+      "Holborn"
+    ],
+    "postcode": "WC1R 4TL",
+    "rawText": "41 Eagle Street, Holborn, London WC1R 4TL, UK",
+    "canonical": {
+      "tokens": [
+        "eagle",
+        "street",
+        "holborn",
+        "london"
+      ],
+      "bigrams": [
+        "eagle street",
+        "street holborn",
+        "holborn london"
+      ],
+      "postcodeOutward": "WC1R",
+      "postcodeInward": "4TL",
+      "numbers": [
+        "41"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-127",
+    "type": "EMBASSY",
+    "addressLines": [
+      "9 Wilton Crescent",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8SP",
+    "rawText": "9 Wilton Crescent, Belgravia, London SW1X 8SP, UK",
+    "canonical": {
+      "tokens": [
+        "wilton",
+        "crescent",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "wilton crescent",
+        "crescent belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8SP",
+      "numbers": [
+        "9"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-128",
+    "type": "EMBASSY",
+    "addressLines": [
+      "25 Kensington Palace Gardens"
+    ],
+    "postcode": "W8 4QY",
+    "rawText": "25 Kensington Palace Gardens, London W8 4QY, UK",
+    "canonical": {
+      "tokens": [
+        "kensington",
+        "palace",
+        "gardens",
+        "london"
+      ],
+      "bigrams": [
+        "kensington palace",
+        "palace gardens",
+        "gardens london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4QY",
+      "numbers": [
+        "25"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-129",
+    "type": "EMBASSY",
+    "addressLines": [
+      "17 Dartmouth Street",
+      "Westminster"
+    ],
+    "postcode": "SW1H 9BL",
+    "rawText": "17 Dartmouth Street, Westminster, London SW1H 9BL, UK",
+    "canonical": {
+      "tokens": [
+        "dartmouth",
+        "street",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "dartmouth street",
+        "street westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1H",
+      "postcodeInward": "9BL",
+      "numbers": [
+        "17"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-130",
+    "type": "EMBASSY",
+    "addressLines": [
+      "Flat 4",
+      "7-8 Davenant Street"
+    ],
+    "postcode": "E1 5NB",
+    "rawText": "Flat 4, 7-8 Davenant Street, London E1 5NB, UK",
+    "canonical": {
+      "tokens": [
+        "flat",
+        "davenant",
+        "street",
+        "london"
+      ],
+      "bigrams": [
+        "flat davenant",
+        "davenant street",
+        "street london"
+      ],
+      "postcodeOutward": "E1",
+      "postcodeInward": "5NB",
+      "numbers": [
+        "4",
+        "7",
+        "8"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-131",
+    "type": "EMBASSY",
+    "addressLines": [
+      "Flat 3",
+      "3 Vereker Road",
+      "West Kensington"
+    ],
+    "postcode": "W14 9JR",
+    "rawText": "Flat 3, 3 Vereker Road, West Kensington, London W14 9JR, UK",
+    "canonical": {
+      "tokens": [
+        "flat",
+        "vereker",
+        "road",
+        "west",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "flat vereker",
+        "vereker road",
+        "road west",
+        "west kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "W14",
+      "postcodeInward": "9JR",
+      "numbers": [
+        "3",
+        "3"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-132",
+    "type": "EMBASSY",
+    "addressLines": [
+      "South Africa House",
+      "Trafalgar Square"
+    ],
+    "postcode": "WC2N 5DP",
+    "rawText": "South Africa House, Trafalgar Square, London WC2N 5DP, UK",
+    "canonical": {
+      "tokens": [
+        "south",
+        "africa",
+        "house",
+        "trafalgar",
+        "square",
+        "london"
+      ],
+      "bigrams": [
+        "south africa",
+        "africa house",
+        "house trafalgar",
+        "trafalgar square",
+        "square london"
+      ],
+      "postcodeOutward": "WC2N",
+      "postcodeInward": "5DP",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-133",
+    "type": "EMBASSY",
+    "addressLines": [
+      "60 Buckingham Gate",
+      "Westminster"
+    ],
+    "postcode": "SW1E 6AJ",
+    "rawText": "60 Buckingham Gate, Westminster, London SW1E 6AJ, UK",
+    "canonical": {
+      "tokens": [
+        "buckingham",
+        "gate",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "buckingham gate",
+        "gate westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1E",
+      "postcodeInward": "6AJ",
+      "numbers": [
+        "60"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-134",
+    "type": "EMBASSY",
+    "addressLines": [
+      "22-25 Portman Close",
+      "Marylebone"
+    ],
+    "postcode": "W1H 6BS",
+    "rawText": "22-25 Portman Close, Marylebone, London W1H 6BS, UK",
+    "canonical": {
+      "tokens": [
+        "portman",
+        "close",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "portman close",
+        "close marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1H",
+      "postcodeInward": "6BS",
+      "numbers": [
+        "22",
+        "25"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-135",
+    "type": "EMBASSY",
+    "addressLines": [
+      "39 Chesham Place",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8SB",
+    "rawText": "39 Chesham Place, Belgravia, London SW1X 8SB, UK",
+    "canonical": {
+      "tokens": [
+        "chesham",
+        "place",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "chesham place",
+        "place belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8SB",
+      "numbers": [
+        "39"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-136",
+    "type": "EMBASSY",
+    "addressLines": [
+      "13 Hyde Park Gardens",
+      "Paddington"
+    ],
+    "postcode": "W2 2LU",
+    "rawText": "13 Hyde Park Gardens, Paddington, London W2 2LU, UK",
+    "canonical": {
+      "tokens": [
+        "hyde",
+        "park",
+        "gardens",
+        "paddington",
+        "london"
+      ],
+      "bigrams": [
+        "hyde park",
+        "park gardens",
+        "gardens paddington",
+        "paddington london"
+      ],
+      "postcodeOutward": "W2",
+      "postcodeInward": "2LU",
+      "numbers": [
+        "13"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-137",
+    "type": "EMBASSY",
+    "addressLines": [
+      "3 Cleveland Row",
+      "St James's"
+    ],
+    "postcode": "SW1A 1DD",
+    "rawText": "3 Cleveland Row, St James's, London SW1A 1DD, UK",
+    "canonical": {
+      "tokens": [
+        "cleveland",
+        "row",
+        "st",
+        "james",
+        "london"
+      ],
+      "bigrams": [
+        "cleveland row",
+        "row st",
+        "st james",
+        "james london"
+      ],
+      "postcodeOutward": "SW1A",
+      "postcodeInward": "1DD",
+      "numbers": [
+        "3"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-138",
+    "type": "EMBASSY",
+    "addressLines": [
+      "86 Gloucester Place",
+      "Marylebone"
+    ],
+    "postcode": "W1U 6HP",
+    "rawText": "86 Gloucester Place, Marylebone, London W1U 6HP, UK",
+    "canonical": {
+      "tokens": [
+        "gloucester",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "gloucester place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1U",
+      "postcodeInward": "6HP",
+      "numbers": [
+        "86"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-139",
+    "type": "EMBASSY",
+    "addressLines": [
+      "11 Montagu Place",
+      "Marylebone"
+    ],
+    "postcode": "W1H 2AL",
+    "rawText": "11 Montagu Place, Marylebone, London W1H 2AL, UK",
+    "canonical": {
+      "tokens": [
+        "montagu",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "montagu place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1H",
+      "postcodeInward": "2AL",
+      "numbers": [
+        "11"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-140",
+    "type": "EMBASSY",
+    "addressLines": [
+      "16-18 Montagu Place",
+      "Marylebone"
+    ],
+    "postcode": "W1H 2BQ",
+    "rawText": "16-18 Montagu Place, Marylebone, London W1H 2BQ, UK",
+    "canonical": {
+      "tokens": [
+        "montagu",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "montagu place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1H",
+      "postcodeInward": "2BQ",
+      "numbers": [
+        "16",
+        "18"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-141",
+    "type": "EMBASSY",
+    "addressLines": [
+      "8 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8PH",
+    "rawText": "8 Belgrave Square, Belgravia, London SW1X 8PH, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8PH",
+      "numbers": [
+        "8"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-142",
+    "type": "EMBASSY",
+    "addressLines": [
+      "110 Clarendon Road",
+      "Holland Park"
+    ],
+    "postcode": "W11 2HR",
+    "rawText": "110 Clarendon Road, Holland Park, London W11 2HR, UK",
+    "canonical": {
+      "tokens": [
+        "clarendon",
+        "road",
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "clarendon road",
+        "road holland",
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "2HR",
+      "numbers": [
+        "110"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-143",
+    "type": "EMBASSY",
+    "addressLines": [
+      "3 Stratford Place",
+      "Marylebone"
+    ],
+    "postcode": "W1C 1AS",
+    "rawText": "3 Stratford Place, Marylebone, London W1C 1AS, UK",
+    "canonical": {
+      "tokens": [
+        "stratford",
+        "place",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "stratford place",
+        "place marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1C",
+      "postcodeInward": "1AS",
+      "numbers": [
+        "3"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-144",
+    "type": "EMBASSY",
+    "addressLines": [
+      "29-30 Queen's Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 5JB",
+    "rawText": "29-30 Queen's Gate, South Kensington, London SW7 5JB, UK",
+    "canonical": {
+      "tokens": [
+        "queen",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "queen gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "5JB",
+      "numbers": [
+        "29",
+        "30"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-145",
+    "type": "EMBASSY",
+    "addressLines": [
+      "Units 3 & 4",
+      "2nd Floor",
+      "1 Coldbath Square",
+      "Farringdon"
+    ],
+    "postcode": "EC1R 5HL",
+    "rawText": "Units 3 & 4, 2nd Floor, 1 Coldbath Square, Farringdon, London EC1R 5HL, UK",
+    "canonical": {
+      "tokens": [
+        "units",
+        "2nd",
+        "floor",
+        "coldbath",
+        "square",
+        "farringdon",
+        "london"
+      ],
+      "bigrams": [
+        "units 2nd",
+        "2nd floor",
+        "floor coldbath",
+        "coldbath square",
+        "square farringdon",
+        "farringdon london"
+      ],
+      "postcodeOutward": "EC1R",
+      "postcodeInward": "5HL",
+      "numbers": [
+        "3",
+        "4",
+        "1"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-146",
+    "type": "EMBASSY",
+    "addressLines": [
+      "36 Molyneux Street",
+      "Marylebone"
+    ],
+    "postcode": "W1H 5BQ",
+    "rawText": "36 Molyneux Street, Marylebone, London W1H 5BQ, UK",
+    "canonical": {
+      "tokens": [
+        "molyneux",
+        "street",
+        "marylebone",
+        "london"
+      ],
+      "bigrams": [
+        "molyneux street",
+        "street marylebone",
+        "marylebone london"
+      ],
+      "postcodeOutward": "W1H",
+      "postcodeInward": "5BQ",
+      "numbers": [
+        "36"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-147",
+    "type": "EMBASSY",
+    "addressLines": [
+      "42 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8NT",
+    "rawText": "42 Belgrave Square, Belgravia, London SW1X 8NT, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8NT",
+      "numbers": [
+        "42"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-148",
+    "type": "EMBASSY",
+    "addressLines": [
+      "29 Prince's Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 1QG",
+    "rawText": "29 Prince's Gate, South Kensington, London SW7 1QG, UK",
+    "canonical": {
+      "tokens": [
+        "prince",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "prince gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "1QG",
+      "numbers": [
+        "29"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-149",
+    "type": "EMBASSY",
+    "addressLines": [
+      "43 Belgrave Square",
+      "Belgravia"
+    ],
+    "postcode": "SW1X 8PA",
+    "rawText": "43 Belgrave Square, Belgravia, London SW1X 8PA, UK",
+    "canonical": {
+      "tokens": [
+        "belgrave",
+        "square",
+        "belgravia",
+        "london"
+      ],
+      "bigrams": [
+        "belgrave square",
+        "square belgravia",
+        "belgravia london"
+      ],
+      "postcodeOutward": "SW1X",
+      "postcodeInward": "8PA",
+      "numbers": [
+        "43"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-150",
+    "type": "EMBASSY",
+    "addressLines": [
+      "131 Holland Park Avenue"
+    ],
+    "postcode": "W11 4UT",
+    "rawText": "131 Holland Park Avenue, London W11 4UT, UK",
+    "canonical": {
+      "tokens": [
+        "holland",
+        "park",
+        "avenue",
+        "london"
+      ],
+      "bigrams": [
+        "holland park",
+        "park avenue",
+        "avenue london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "4UT",
+      "numbers": [
+        "131"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-151",
+    "type": "EMBASSY",
+    "addressLines": [
+      "58-59 Trafalgar Square"
+    ],
+    "postcode": "WC2N 5DX",
+    "rawText": "58-59 Trafalgar Square, London WC2N 5DX, UK",
+    "canonical": {
+      "tokens": [
+        "trafalgar",
+        "square",
+        "london"
+      ],
+      "bigrams": [
+        "trafalgar square",
+        "square london"
+      ],
+      "postcodeOutward": "WC2N",
+      "postcodeInward": "5DX",
+      "numbers": [
+        "58",
+        "59"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-152",
+    "type": "EMBASSY",
+    "addressLines": [
+      "60 Holland Park"
+    ],
+    "postcode": "W11 3SJ",
+    "rawText": "60 Holland Park, London W11 3SJ, UK",
+    "canonical": {
+      "tokens": [
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "3SJ",
+      "numbers": [
+        "60"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-153",
+    "type": "EMBASSY",
+    "addressLines": [
+      "30 Prince's Gate",
+      "South Kensington"
+    ],
+    "postcode": "SW7 1PT",
+    "rawText": "30 Prince's Gate, South Kensington, London SW7 1PT, UK",
+    "canonical": {
+      "tokens": [
+        "prince",
+        "gate",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "prince gate",
+        "gate south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "1PT",
+      "numbers": [
+        "30"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-154",
+    "type": "EMBASSY",
+    "addressLines": [
+      "33 Nine Elms Lane"
+    ],
+    "postcode": "SW11 7US",
+    "rawText": "33 Nine Elms Lane, London SW11 7US, UK",
+    "canonical": {
+      "tokens": [
+        "nine",
+        "elms",
+        "lane",
+        "london"
+      ],
+      "bigrams": [
+        "nine elms",
+        "elms lane",
+        "lane london"
+      ],
+      "postcodeOutward": "SW11",
+      "postcodeInward": "7US",
+      "numbers": [
+        "33"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-155",
+    "type": "EMBASSY",
+    "addressLines": [
+      "150 Brompton Road",
+      "Knightsbridge"
+    ],
+    "postcode": "SW3 1HX",
+    "rawText": "150 Brompton Road, Knightsbridge, London SW3 1HX, UK",
+    "canonical": {
+      "tokens": [
+        "brompton",
+        "road",
+        "knightsbridge",
+        "london"
+      ],
+      "bigrams": [
+        "brompton road",
+        "road knightsbridge",
+        "knightsbridge london"
+      ],
+      "postcodeOutward": "SW3",
+      "postcodeInward": "1HX",
+      "numbers": [
+        "150"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-156",
+    "type": "EMBASSY",
+    "addressLines": [
+      "41 Holland Park"
+    ],
+    "postcode": "W11 3RP",
+    "rawText": "41 Holland Park, London W11 3RP, UK",
+    "canonical": {
+      "tokens": [
+        "holland",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "holland park",
+        "park london"
+      ],
+      "postcodeOutward": "W11",
+      "postcodeInward": "3RP",
+      "numbers": [
+        "41"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-157",
+    "type": "EMBASSY",
+    "addressLines": [
+      "1 Cromwell Road",
+      "South Kensington"
+    ],
+    "postcode": "SW7 2HW",
+    "rawText": "1 Cromwell Road, South Kensington, London SW7 2HW, UK",
+    "canonical": {
+      "tokens": [
+        "cromwell",
+        "road",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "cromwell road",
+        "road south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "2HW",
+      "numbers": [
+        "1"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-158",
+    "type": "EMBASSY",
+    "addressLines": [
+      "12-14 Victoria Road",
+      "Kensington"
+    ],
+    "postcode": "W8 5RD",
+    "rawText": "12-14 Victoria Road, Kensington, London W8 5RD, UK",
+    "canonical": {
+      "tokens": [
+        "victoria",
+        "road",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "victoria road",
+        "road kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "5RD",
+      "numbers": [
+        "12",
+        "14"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-159",
+    "type": "EMBASSY",
+    "addressLines": [
+      "57 Cromwell Road",
+      "South Kensington"
+    ],
+    "postcode": "SW7 2ED",
+    "rawText": "57 Cromwell Road, South Kensington, London SW7 2ED, UK",
+    "canonical": {
+      "tokens": [
+        "cromwell",
+        "road",
+        "south",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "cromwell road",
+        "road south",
+        "south kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "SW7",
+      "postcodeInward": "2ED",
+      "numbers": [
+        "57"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-160",
+    "type": "EMBASSY",
+    "addressLines": [
+      "2 Palace Gate",
+      "Kensington"
+    ],
+    "postcode": "W8 5NG",
+    "rawText": "2 Palace Gate, Kensington, London W8 5NG, UK",
+    "canonical": {
+      "tokens": [
+        "palace",
+        "gate",
+        "kensington",
+        "london"
+      ],
+      "bigrams": [
+        "palace gate",
+        "gate kensington",
+        "kensington london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "5NG",
+      "numbers": [
+        "2"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-embassy-161",
+    "type": "EMBASSY",
+    "addressLines": [
+      "429 Strand"
+    ],
+    "postcode": "WC2R 0JR",
+    "rawText": "429 Strand, London WC2R 0JR, UK",
+    "canonical": {
+      "tokens": [
+        "strand",
+        "london"
+      ],
+      "bigrams": [
+        "strand london"
+      ],
+      "postcodeOutward": "WC2R",
+      "postcodeInward": "0JR",
+      "numbers": [
+        "429"
+      ],
+      "synonymsExpandedTokens": []
+    }
+  }
+]

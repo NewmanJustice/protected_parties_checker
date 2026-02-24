@@ -1,0 +1,61 @@
+Address posted: "Buckingham Palace, Westminster, London SW1A 1AA, UK"
+
+Response:
+
+{
+  "score": 20,
+  "explain": {
+    "normalized": "BUCKINGHAM PALACE WESTMINSTER LONDON SW1A 1AA UK",
+    "tokens": {
+      "postcode": "SW1A 1AA",
+      "numbers": [],
+      "text": [
+        "BUCKINGHAM",
+        "PALACE",
+        "WESTMINSTER",
+        "LONDON",
+        "UK"
+      ]
+    },
+    "weights": {
+      "postcode": 40,
+      "numbers": 20,
+      "text": 40
+    },
+    "components": {
+      "postcode": {
+        "input": "SW1A 1AA",
+        "candidate": "SW1A London",
+        "score": 0
+      },
+      "numbers": {
+        "input": [],
+        "candidate": [],
+        "score": 0
+      },
+      "text": {
+        "input": [
+          "BUCKINGHAM",
+          "PALACE",
+          "WESTMINSTER",
+          "LONDON",
+          "UK"
+        ],
+        "candidate": [
+          "BUCKINGHAM",
+          "PALACE",
+          "WESTMINSTER",
+          "LONDON",
+          "SW1A",
+          "1AA",
+          "CROWN",
+          "PROPERTY",
+          "CROWN"
+        ],
+        "score": 0.506699049550359
+      }
+    },
+    "capped": true,
+    "cappedReason": "Postcode mismatch"
+  }
+}

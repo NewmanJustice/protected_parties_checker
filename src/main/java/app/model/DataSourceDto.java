@@ -1,0 +1,41 @@
+package app.model;
+
+public class DataSourceDto {
+
+    private String name;
+    private String path;
+    private boolean enabled;
+
+    public DataSourceDto() {
+    }
+
+    public DataSourceDto(String name, String path, boolean enabled) {
+        this.name = name;
+        this.path = path;
+        this.enabled = enabled;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public String getPath() {
+        return path;
+    }
+
+    public void setPath(String path) {
+        this.path = path;
+    }
+
+    public boolean isEnabled() {
+        return enabled;
+    }
+
+    public void setEnabled(boolean enabled) {
+        this.enabled = enabled;
+    }
+}

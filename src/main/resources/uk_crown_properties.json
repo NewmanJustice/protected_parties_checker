@@ -1,0 +1,594 @@
+[
+  {
+    "id": "protected-crown-001",
+    "type": "CROWN",
+    "addressLines": [
+      "Buckingham Palace",
+      "Westminster"
+    ],
+    "postcode": "SW1A 1AA",
+    "rawText": "Buckingham Palace, Westminster, London SW1A 1AA, UK",
+    "canonical": {
+      "tokens": [
+        "buckingham",
+        "palace",
+        "westminster",
+        "london"
+      ],
+      "bigrams": [
+        "buckingham palace",
+        "palace westminster",
+        "westminster london"
+      ],
+      "postcodeOutward": "SW1A",
+      "postcodeInward": "1AA",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-002",
+    "type": "CROWN",
+    "addressLines": [
+      "Windsor Castle"
+    ],
+    "postcode": "SL4 1NJ",
+    "rawText": "Windsor Castle, Windsor SL4 1NJ, UK",
+    "canonical": {
+      "tokens": [
+        "windsor",
+        "castle"
+      ],
+      "bigrams": [
+        "windsor castle"
+      ],
+      "postcodeOutward": "SL4",
+      "postcodeInward": "1NJ",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-003",
+    "type": "CROWN",
+    "addressLines": [
+      "Sandringham House",
+      "Sandringham"
+    ],
+    "postcode": "PE35 6EN",
+    "rawText": "Sandringham House, Sandringham, Norfolk PE35 6EN, UK",
+    "canonical": {
+      "tokens": [
+        "sandringham",
+        "house",
+        "norfolk"
+      ],
+      "bigrams": [
+        "sandringham house",
+        "house norfolk"
+      ],
+      "postcodeOutward": "PE35",
+      "postcodeInward": "6EN",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-004",
+    "type": "CROWN",
+    "addressLines": [
+      "Balmoral Castle"
+    ],
+    "postcode": "AB35 5TB",
+    "rawText": "Balmoral Castle, Ballater AB35 5TB, UK",
+    "canonical": {
+      "tokens": [
+        "balmoral",
+        "castle",
+        "ballater"
+      ],
+      "bigrams": [
+        "balmoral castle",
+        "castle ballater"
+      ],
+      "postcodeOutward": "AB35",
+      "postcodeInward": "5TB",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-005",
+    "type": "CROWN",
+    "addressLines": [
+      "Palace of Holyroodhouse",
+      "Canongate"
+    ],
+    "postcode": "EH8 8DX",
+    "rawText": "Palace of Holyroodhouse, Canongate, Edinburgh EH8 8DX, UK",
+    "canonical": {
+      "tokens": [
+        "palace",
+        "of",
+        "holyroodhouse",
+        "canongate",
+        "edinburgh"
+      ],
+      "bigrams": [
+        "palace of",
+        "of holyroodhouse",
+        "holyroodhouse canongate",
+        "canongate edinburgh"
+      ],
+      "postcodeOutward": "EH8",
+      "postcodeInward": "8DX",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-006",
+    "type": "CROWN",
+    "addressLines": [
+      "Hillsborough Castle",
+      "The Square"
+    ],
+    "postcode": "BT26 6AG",
+    "rawText": "Hillsborough Castle, The Square, Hillsborough BT26 6AG, UK",
+    "canonical": {
+      "tokens": [
+        "hillsborough",
+        "castle",
+        "the",
+        "square"
+      ],
+      "bigrams": [
+        "hillsborough castle",
+        "castle the",
+        "the square"
+      ],
+      "postcodeOutward": "BT26",
+      "postcodeInward": "6AG",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-007",
+    "type": "CROWN",
+    "addressLines": [
+      "St James's Palace",
+      "Marlborough Road"
+    ],
+    "postcode": "SW1A 1BQ",
+    "rawText": "St James's Palace, Marlborough Road, London SW1A 1BQ, UK",
+    "canonical": {
+      "tokens": [
+        "st",
+        "james",
+        "palace",
+        "marlborough",
+        "road",
+        "london"
+      ],
+      "bigrams": [
+        "st james",
+        "james palace",
+        "palace marlborough",
+        "marlborough road",
+        "road london"
+      ],
+      "postcodeOutward": "SW1A",
+      "postcodeInward": "1BQ",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-008",
+    "type": "CROWN",
+    "addressLines": [
+      "Kensington Palace",
+      "Kensington Gardens"
+    ],
+    "postcode": "W8 4PX",
+    "rawText": "Kensington Palace, Kensington Gardens, London W8 4PX, UK",
+    "canonical": {
+      "tokens": [
+        "kensington",
+        "palace",
+        "gardens",
+        "london"
+      ],
+      "bigrams": [
+        "kensington palace",
+        "palace gardens",
+        "gardens london"
+      ],
+      "postcodeOutward": "W8",
+      "postcodeInward": "4PX",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-009",
+    "type": "CROWN",
+    "addressLines": [
+      "Clarence House"
+    ],
+    "postcode": "SW1A 1BA",
+    "rawText": "Clarence House, London SW1A 1BA, UK",
+    "canonical": {
+      "tokens": [
+        "clarence",
+        "house",
+        "london"
+      ],
+      "bigrams": [
+        "clarence house",
+        "house london"
+      ],
+      "postcodeOutward": "SW1A",
+      "postcodeInward": "1BA",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-010",
+    "type": "CROWN",
+    "addressLines": [
+      "Windsor Great Park"
+    ],
+    "postcode": "Windsor",
+    "rawText": "Windsor Great Park, Windsor, UK",
+    "canonical": {
+      "tokens": [
+        "windsor",
+        "great",
+        "park",
+        "windsor"
+      ],
+      "bigrams": [
+        "windsor great",
+        "great park",
+        "park windsor"
+      ],
+      "postcodeOutward": "Windsor",
+      "postcodeInward": "",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "crown",
+        "property"
+      ]
+    }
+  },
+  {
+    "id": "protected-crown-011",
+    "type": "CROWN",
+    "addressLines": [
+      "Ascot Racecourse"
+    ],
+    "postcode": "SL5 7JX",
+    "rawText": "Ascot Racecourse, Ascot SL5 7JX, UK",
+    "canonical": {
+      "tokens": [
+        "ascot",
+        "racecourse"
+      ],
+      "bigrams": [
+        "ascot racecourse"
+      ],
+      "postcodeOutward": "SL5",
+      "postcodeInward": "7JX",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-012",
+    "type": "CROWN",
+    "addressLines": [
+      "Regent Street"
+    ],
+    "postcode": "London",
+    "rawText": "Regent Street, London, UK",
+    "canonical": {
+      "tokens": [
+        "regent",
+        "street",
+        "london"
+      ],
+      "bigrams": [
+        "regent street",
+        "street london"
+      ],
+      "postcodeOutward": "London",
+      "postcodeInward": "",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "crown",
+        "property"
+      ]
+    }
+  },
+  {
+    "id": "protected-crown-013",
+    "type": "CROWN",
+    "addressLines": [
+      "St James's Market"
+    ],
+    "postcode": "SW1Y 4AH",
+    "rawText": "St James's Market, London SW1Y 4AH, UK",
+    "canonical": {
+      "tokens": [
+        "st",
+        "james",
+        "market",
+        "london"
+      ],
+      "bigrams": [
+        "st james",
+        "james market",
+        "market london"
+      ],
+      "postcodeOutward": "SW1Y",
+      "postcodeInward": "4AH",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-014",
+    "type": "CROWN",
+    "addressLines": [
+      "Regent's Park"
+    ],
+    "postcode": "NW1 4NR",
+    "rawText": "Regent's Park, London NW1 4NR, UK",
+    "canonical": {
+      "tokens": [
+        "regent",
+        "park",
+        "london"
+      ],
+      "bigrams": [
+        "regent park",
+        "park london"
+      ],
+      "postcodeOutward": "NW1",
+      "postcodeInward": "4NR",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-015",
+    "type": "CROWN",
+    "addressLines": [
+      "Glenlivet Estate",
+      "Tomintoul"
+    ],
+    "postcode": "AB37 9EX",
+    "rawText": "Glenlivet Estate, Tomintoul, Ballindalloch AB37 9EX, UK",
+    "canonical": {
+      "tokens": [
+        "glenlivet",
+        "estate",
+        "tomintoul",
+        "ballindalloch"
+      ],
+      "bigrams": [
+        "glenlivet estate",
+        "estate tomintoul",
+        "tomintoul ballindalloch"
+      ],
+      "postcodeOutward": "AB37",
+      "postcodeInward": "9EX",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-016",
+    "type": "CROWN",
+    "addressLines": [
+      "Fochabers Estate",
+      "Fochabers"
+    ],
+    "postcode": "IV32 7LD",
+    "rawText": "Fochabers Estate, Fochabers, Moray IV32 7LD, UK",
+    "canonical": {
+      "tokens": [
+        "fochabers",
+        "estate",
+        "moray"
+      ],
+      "bigrams": [
+        "fochabers estate",
+        "estate moray"
+      ],
+      "postcodeOutward": "IV32",
+      "postcodeInward": "7LD",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-017",
+    "type": "CROWN",
+    "addressLines": [
+      "Applegirth Estate"
+    ],
+    "postcode": "DG11 3JY",
+    "rawText": "Applegirth Estate, Lockerbie DG11 3JY, UK",
+    "canonical": {
+      "tokens": [
+        "applegirth",
+        "estate",
+        "lockerbie"
+      ],
+      "bigrams": [
+        "applegirth estate",
+        "estate lockerbie"
+      ],
+      "postcodeOutward": "DG11",
+      "postcodeInward": "3JY",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-018",
+    "type": "CROWN",
+    "addressLines": [
+      "Whitehill Estate",
+      "Rosewell"
+    ],
+    "postcode": "EH24 9EF",
+    "rawText": "Whitehill Estate, Rosewell, Midlothian EH24 9EF, UK",
+    "canonical": {
+      "tokens": [
+        "whitehill",
+        "estate",
+        "rosewell",
+        "midlothian"
+      ],
+      "bigrams": [
+        "whitehill estate",
+        "estate rosewell",
+        "rosewell midlothian"
+      ],
+      "postcodeOutward": "EH24",
+      "postcodeInward": "9EF",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-019",
+    "type": "CROWN",
+    "addressLines": [
+      "Windsor Home Park"
+    ],
+    "postcode": "Windsor",
+    "rawText": "Windsor Home Park, Windsor, UK",
+    "canonical": {
+      "tokens": [
+        "windsor",
+        "home",
+        "park",
+        "windsor"
+      ],
+      "bigrams": [
+        "windsor home",
+        "home park",
+        "park windsor"
+      ],
+      "postcodeOutward": "Windsor",
+      "postcodeInward": "",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "crown",
+        "property"
+      ]
+    }
+  },
+  {
+    "id": "protected-crown-020",
+    "type": "CROWN",
+    "addressLines": [
+      "Savill Garden",
+      "Wick Lane",
+      "Englefield Green"
+    ],
+    "postcode": "TW20 0UJ",
+    "rawText": "Savill Garden, Wick Lane, Englefield Green, Egham TW20 0UJ, UK",
+    "canonical": {
+      "tokens": [
+        "savill",
+        "garden",
+        "wick",
+        "lane",
+        "englefield",
+        "green",
+        "egham"
+      ],
+      "bigrams": [
+        "savill garden",
+        "garden wick",
+        "wick lane",
+        "lane englefield",
+        "englefield green",
+        "green egham"
+      ],
+      "postcodeOutward": "TW20",
+      "postcodeInward": "0UJ",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-021",
+    "type": "CROWN",
+    "addressLines": [
+      "Cumberland Lodge",
+      "Windsor Great Park"
+    ],
+    "postcode": "SL4 2HP",
+    "rawText": "Cumberland Lodge, Windsor Great Park, Windsor SL4 2HP, UK",
+    "canonical": {
+      "tokens": [
+        "cumberland",
+        "lodge",
+        "windsor",
+        "great",
+        "park"
+      ],
+      "bigrams": [
+        "cumberland lodge",
+        "lodge windsor",
+        "windsor great",
+        "great park"
+      ],
+      "postcodeOutward": "SL4",
+      "postcodeInward": "2HP",
+      "numbers": [],
+      "synonymsExpandedTokens": []
+    }
+  },
+  {
+    "id": "protected-crown-022",
+    "type": "CROWN",
+    "addressLines": [
+      "Various coastal locations"
+    ],
+    "postcode": "Various coastal locations",
+    "rawText": "Various coastal locations, UK",
+    "canonical": {
+      "tokens": [
+        "various",
+        "coastal",
+        "locations",
+        "various",
+        "coastal",
+        "locations"
+      ],
+      "bigrams": [
+        "various coastal",
+        "coastal locations",
+        "locations various",
+        "various coastal",
+        "coastal locations"
+      ],
+      "postcodeOutward": "Various",
+      "postcodeInward": "coastal",
+      "numbers": [],
+      "synonymsExpandedTokens": [
+        "crown",
+        "property"
+      ]
+    }
+  }
+]
